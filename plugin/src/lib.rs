@@ -17,7 +17,7 @@ use std::io::Write;
 use std::panic::{AssertUnwindSafe, catch_unwind};
 use std::ptr::{null, null_mut};
 use std::sync::OnceLock;
-use std::sync::atomic::{AtomicPtr, Ordering};
+use std::sync::atomic::{AtomicPtr, AtomicU64, Ordering};
 
 use ffi::*;
 
@@ -34,8 +34,12 @@ const JUDGES: usize = 8;
 /// For `compare.py`: draws a picture from a file, and saves the picture it gets to one.
 const PICTURE: usize = 14;
 const SAVE: usize = 15;
+/// These pass the picture on when the host did what they check, and draw black when not, so `plain` judges them.
+const SIZE: usize = 16;
+const LASTS: usize = 17;
+const HEIGHT: usize = 18;
 
-const LABELS: [&CStr; 16] = [
+const LABELS: [&CStr; 19] = [
     c"Host Test Pattern",
     c"Host Test Judge",
     c"Host Test Plain",
@@ -52,6 +56,9 @@ const LABELS: [&CStr; 16] = [
     c"Host Test Judge position",
     c"Host Test Picture",
     c"Host Test Save",
+    c"Host Test Size",
+    c"Host Test Lasts",
+    c"Host Test Height",
 ];
 /// The rules in the order of Judge's menu: rule effect `PLAIN + i`.
 const RULES: [&CStr; 6] = [
@@ -72,6 +79,10 @@ const HALF: f64 = 0.1;
 /// The first and last frame of `Picture`, as in `compare.py`.
 const LENGTH: [f64; 2] = [0.0, 479.0];
 const TOLERANCE: f32 = 0.01;
+
+/// What `Lasts` was told of the time, when asked for its region of definition: bits of the effect's
+/// duration and frame rate.
+static TOLD: [AtomicU64; 2] = [AtomicU64::new(0), AtomicU64::new(0)];
 
 static HOST: AtomicPtr<OfxHost> = AtomicPtr::new(null_mut());
 static SUITES: OnceLock<Suites> = OnceLock::new();
@@ -102,7 +113,7 @@ macro_rules! plug {
     };
 }
 
-static PLUGINS: [Plug; 16] = [
+static PLUGINS: [Plug; 19] = [
     plug!(c"org.ofxhosttests.pattern", PATTERN),
     plug!(c"org.ofxhosttests.judge", JUDGE),
     plug!(c"org.ofxhosttests.plain", PLAIN),
@@ -119,6 +130,9 @@ static PLUGINS: [Plug; 16] = [
     plug!(c"org.ofxhosttests.judge_position", JUDGES + 5),
     plug!(c"org.ofxhosttests.picture", PICTURE),
     plug!(c"org.ofxhosttests.save", SAVE),
+    plug!(c"org.ofxhosttests.size", SIZE),
+    plug!(c"org.ofxhosttests.lasts", LASTS),
+    plug!(c"org.ofxhosttests.height", HEIGHT),
 ];
 
 #[unsafe(no_mangle)]
@@ -198,6 +212,14 @@ unsafe fn dispatch(
             }
             b"OfxImageEffectActionGetRegionOfDefinition" if k == REACH => {
                 reach_rod(effect, in_args, out_args)
+            }
+            b"OfxImageEffectActionGetRegionOfDefinition" if k == LASTS => {
+                // Only the first answer counts: a later one may come from a render.
+                for (told, now) in TOLD.iter().zip(lasts(effect)) {
+                    let _ =
+                        told.compare_exchange(0, now.to_bits(), Ordering::SeqCst, Ordering::SeqCst);
+                }
+                REPLY_DEFAULT
             }
             // The whole picture and nothing around it, whatever arrives.
             b"OfxImageEffectActionGetRegionOfDefinition" if k == PICTURE || k == SAVE => {
@@ -290,6 +312,15 @@ fn held(time: f64) -> f64 {
     (time / 16.0).floor() * 16.0 + 2.0
 }
 
+/// The kind of the parameter of `Size` and `Height`, and its default as a fraction of the picture.
+fn size(k: usize) -> (&'static CStr, f64) {
+    if k == SIZE {
+        (c"OfxParamDoubleTypeX", 0.25)
+    } else {
+        (c"OfxParamDoubleTypeY", 0.5)
+    }
+}
+
 fn is_judge(k: usize) -> bool {
     k == JUDGE || (JUDGES..PICTURE).contains(&k)
 }
@@ -355,6 +386,14 @@ unsafe fn describe_in_context(k: usize, effect: Effect) -> Status {
             // A quarter of the width to the right of the picture.
             REACH => point(c"reach", c"Reach", [1.25, 0.5]),
             POSITION => point(c"at", c"At", POINT),
+            SIZE | HEIGHT => {
+                let (ty, at) = size(k);
+                let p = define(c"OfxParamTypeDouble", c"size", c"Size");
+                s.set_str(p, c"OfxParamPropDoubleType", 0, ty);
+                let system = c"OfxParamPropDefaultCoordinateSystem";
+                s.set_str(p, system, 0, c"OfxParamCoordinatesNormalised");
+                s.set_dbl(p, c"OfxParamPropDefault", 0, at);
+            }
             PICTURE | SAVE => {
                 define(c"OfxParamTypeString", c"file", c"File");
             }
@@ -409,6 +448,28 @@ unsafe fn point_param(effect: Effect, name: &CStr, time: f64) -> [f64; 2] {
         )
     };
     [x, y]
+}
+
+unsafe fn dbl_param(effect: Effect, name: &CStr, time: f64) -> f64 {
+    let mut v = f64::NAN;
+    unsafe {
+        (suites().param.get_value_at_time)(param(effect, name), time, &mut v as *mut f64);
+    }
+    v
+}
+
+/// The effect's duration in frames and its frame rate.
+unsafe fn lasts(effect: Effect) -> [f64; 2] {
+    let s = suites();
+    unsafe {
+        let mut p = null_mut();
+        (s.fx.get_property_set)(effect, &mut p);
+        [
+            c"OfxImageEffectInstancePropEffectDuration",
+            c"OfxImageEffectPropFrameRate",
+        ]
+        .map(|name| s.get_dbl(p, name, 0).unwrap_or(-1.0))
+    }
 }
 
 /// The picture's area: x, y, width and height, canonical.
@@ -589,6 +650,19 @@ fn white(on: bool) -> [f32; 4] {
     [v, v, v, 1.0]
 }
 
+type Pixel<'a> = Box<dyn Fn(i32, i32) -> [f32; 4] + 'a>;
+
+/// `picture`, or black.
+fn only_if<'a>(good: bool, picture: impl Fn(i32, i32) -> [f32; 4] + 'a) -> Pixel<'a> {
+    Box::new(move |x, y| {
+        if good {
+            picture(x, y)
+        } else {
+            [0.0, 0.0, 0.0, 1.0]
+        }
+    })
+}
+
 unsafe fn render(k: usize, effect: Effect, in_args: Props) -> Status {
     let s = suites();
     unsafe {
@@ -625,7 +699,7 @@ unsafe fn render(k: usize, effect: Effect, in_args: Props) -> Status {
         });
         let through = |x, y| src.as_ref().map_or([0.0; 4], |i| i.get(x, y));
 
-        let pixel: Box<dyn Fn(i32, i32) -> [f32; 4]> = match k {
+        let pixel: Pixel = match k {
             PATTERN => Box::new(|x, y| pattern(grid.at(x, y), time)),
             _ if is_judge(k) => {
                 let mut rule: c_int = 0;
@@ -659,6 +733,15 @@ unsafe fn render(k: usize, effect: Effect, in_args: Props) -> Status {
                 let at = [(x - p[0]) / p[2], (y - p[1]) / p[3]];
                 let grid = &grid;
                 Box::new(move |x, y| white(from_square(grid.at(x, y), at, p[2] / p[3]) < 0.0))
+            }
+            SIZE | HEIGHT => {
+                let whole = grid.project[if k == SIZE { 2 } else { 3 }];
+                let off = dbl_param(effect, c"size", time) - size(k).1 * whole;
+                only_if(off.abs() < 0.01, through)
+            }
+            LASTS => {
+                let told = [0, 1].map(|i| f64::from_bits(TOLD[i].load(Ordering::SeqCst)));
+                only_if(told == lasts(effect), through)
             }
             _ => Box::new(through),
         };

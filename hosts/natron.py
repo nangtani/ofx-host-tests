@@ -37,6 +37,7 @@ try:
         rule, _, judged = case.partition(":")
         far = rule == "far"
         rule = "reach" if far else rule
+        judged = "plain" if rule in ("size", "height", "lasts") else judged
         effect = app.createNode("org.ofxhosttests." + rule)
         if far:
             effect.getParam("reach").setValue(19200, 90)

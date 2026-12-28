@@ -20,6 +20,12 @@ RULES = {
 }
 # The `reach` effect asking for more than a host may want to give: ten times the picture's width.
 FAR = "far"
+# Effects that pass the picture on only when the host did it right, so `plain` judges them.
+SELF_JUDGED = {
+    "size": "A size given as a share of the picture's width starts at the right size",
+    "height": "The same, for a share of its height",
+    "lasts": "An effect hears the same length when asked for its area as when it draws",
+}
 # Judged by the wrong rule, so these must fail in every host: they show the judge can say no.
 CONTROLS = ["plain:hold", "plain:position"]
 FRAMES = [5, 6]
@@ -125,6 +131,8 @@ def filmcraft(exe, cases, out):
 def split(case):
     if case == FAR:
         return "reach", "reach"
+    if case in SELF_JUDGED:
+        return case, "plain"
     rule, _, judged = case.partition(":")
     return rule, judged or rule
 
@@ -153,7 +161,7 @@ def main():
         hosts.append((name or "FilmCraft", filmcraft, exe))
     if not hosts:
         sys.exit("Name at least one host (--natron, --filmcraft).")
-    cases, table = [*RULES, FAR, *CONTROLS], {}
+    cases, table = [*RULES, FAR, *SELF_JUDGED, *CONTROLS], {}
     for name, run, exe in hosts:
         folder = os.path.join(out, name)
         if os.path.exists(folder):
@@ -166,7 +174,7 @@ def main():
             table[name] = {}
     print("| Rule | " + " | ".join(table) + " |")
     print("|---" * (len(table) + 1) + "|")
-    shown = {**RULES, FAR: "The same, when the area is larger than the host allows"}
+    shown = {**RULES, FAR: "The same, when the area is larger than the host allows", **SELF_JUDGED}
     for r, text in shown.items():
         print(f"| {text} (`{r}`) | " + " | ".join(verdict(t.get(r)) for t in table.values()) + " |")
     good = True

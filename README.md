@@ -2,7 +2,7 @@
 
 Two tests for programs that run OpenFX plugins ("hosts"):
 
-- **`run.py`** checks whether a host follows seven OpenFX rules. The test is itself an OpenFX plugin, so the same file runs
+- **`run.py`** checks whether a host follows ten OpenFX rules. The test is itself an OpenFX plugin, so the same file runs
   in every host.
 - **`compare.py`** draws every installed effect in Natron and in a FilmCraft helper with the same picture and settings, and
   lists the differences.
@@ -12,7 +12,7 @@ They were made for an experimental OpenFX helper for [FilmCraft](https://github.
 [ofx-bridge](https://github.com/aombk/ofx-bridge) is aombk's OpenFX host. This is not part of FilmCraft, Natron, Resolve or
 ofx-bridge. Written and tested with Claude.
 
-## The seven rules
+## The ten rules
 
 Results of 28 December 2026, on Windows:
 
@@ -25,9 +25,16 @@ Results of 28 December 2026, on Windows:
 | `reach`: a larger picture area doesn't crop or shift | pass | not used | pass | **fail** | pass |
 | `position`: a position lands in the right place, right way up | pass | **differs** | pass | pass | pass |
 | `far`: the same as `reach`, asking for more room than the host allows | pass | not tested | pass | not tested | pass |
+| `size`: a size given as a share of the picture's width starts at the right size | pass | not tested | pass | not tested | **fail** |
+| `height`: the same, for a share of its height | **differs** | not tested | pass | not tested | **fail** |
+| `lasts`: an effect hears the same length when asked for its area as when it draws | pass | not tested | pass | not tested | **fail** |
 
 Natron shows that the tests accept a good host, and our helper before the cropping fix that they catch a known fault.
 ofx-bridge was run in our FilmCraft branch, not in EffectCraft, for which it is made.
+Our helper passes the last three rules from `bb48ef90e` on.
+
+Natron multiplies a share of the picture's height by its width: 0.5 of a 1920 x 1080 picture starts at 960, not 540. The
+OpenFX header says such a value is relative to the height.
 
 ### What Resolve does differently
 
@@ -71,6 +78,7 @@ The free edition can't run script files or be controlled from outside, so this p
 
 The report has one line per picture drawn, in the order of the rules, including thumbnails. Look at the lines with
 `"size":[1920,1080]` and times 5 and 6. The last two rules are the ones that must fail.
+The steps were last run before `size`, `height` and `lasts` were added.
 
 ## Comparing real effects with Natron
 
