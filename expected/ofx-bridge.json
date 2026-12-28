@@ -1,0 +1,4638 @@
+{
+ "ofx.net.sf.openfx.AddMix-changed": {
+  "effect": "ofx.net.sf.openfx.AddMix",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.AddMix-second": {
+  "effect": "ofx.net.sf.openfx.AddMix",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.AddMix-start": {
+  "effect": "ofx.net.sf.openfx.AddMix",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.AddPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.AddPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.AddPlugin-second": {
+  "effect": "ofx.net.sf.openfx.AddPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.AddPlugin-start": {
+  "effect": "ofx.net.sf.openfx.AddPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.AdjustRoDPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.AdjustRoDPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.AdjustRoDPlugin-start": {
+  "effect": "ofx.net.sf.openfx.AdjustRoDPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "addPixels",
+    [
+     25.0,
+     25.0
+    ],
+    [
+     4.166666666666667,
+     4.166666666666665
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.AppendClip-changed": {
+  "effect": "ofx.net.sf.openfx.AppendClip",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 17.88888888888889,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.AppendClip-second": {
+  "effect": "ofx.net.sf.openfx.AppendClip",
+  "pass": "second",
+  "result": "different",
+  "wrong": 17.88888888888889,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.AppendClip-start": {
+  "effect": "ofx.net.sf.openfx.AppendClip",
+  "pass": "start",
+  "not_in_natron": [
+   "updateLastFrame"
+  ],
+  "starts_differently": [
+   [
+    "lastFrame",
+    480,
+    0.0
+   ]
+  ],
+  "result": "different",
+  "wrong": 17.88888888888889,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Card3D-changed": {
+  "effect": "ofx.net.sf.openfx.Card3D",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 93.74479166666667,
+  "most": 0.9285168498754501,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Card3D-start": {
+  "effect": "ofx.net.sf.openfx.Card3D",
+  "pass": "start",
+  "not_in_natron": [
+   "axisImportFileReload",
+   "axisExportChanRewrite",
+   "axisTranslate_X",
+   "axisTranslate_Y",
+   "axisTranslate_Z",
+   "axisRotate_X",
+   "axisRotate_Y",
+   "axisRotate_Z",
+   "axisScaling_X",
+   "axisScaling_Y",
+   "axisScaling_Z",
+   "axisSkew_X",
+   "axisSkew_Y",
+   "axisSkew_Z",
+   "axisPivot_X",
+   "axisPivot_Y",
+   "axisPivot_Z",
+   "camImportFileReload",
+   "camExportChanRewrite",
+   "camTranslate_X",
+   "camTranslate_Y",
+   "camTranslate_Z",
+   "camRotate_X",
+   "camRotate_Y",
+   "camRotate_Z",
+   "camScaling_X",
+   "camScaling_Y",
+   "camScaling_Z",
+   "camSkew_X",
+   "camSkew_Y",
+   "camSkew_Z",
+   "camPivot_X",
+   "camPivot_Y",
+   "camPivot_Z",
+   "camwin_translate_X",
+   "camwin_translate_Y",
+   "camwin_scale_X",
+   "camwin_scale_Y",
+   "cardImportFileReload",
+   "cardExportChanRewrite",
+   "cardTranslate_X",
+   "cardTranslate_Y",
+   "cardTranslate_Z",
+   "cardRotate_X",
+   "cardRotate_Y",
+   "cardRotate_Z",
+   "cardScaling_X",
+   "cardScaling_Y",
+   "cardScaling_Z",
+   "cardSkew_X",
+   "cardSkew_Y",
+   "cardSkew_Z",
+   "cardPivot_X",
+   "cardPivot_Y",
+   "cardPivot_Z",
+   "recenter",
+   "NatronParamFormatChoice",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 65.54861111111111,
+  "most": 0.9998932235394022,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CheckerBoardPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.CheckerBoardPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CheckerBoardPlugin-start": {
+  "effect": "ofx.net.sf.openfx.CheckerBoardPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "boxSize",
+    [
+     64.0,
+     64.0
+    ],
+    [
+     10.666666666666666,
+     10.666666666666663
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ChromaKeyerPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ChromaKeyerPlugin",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 26.291666666666668,
+  "most": 0.33861348032951355,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ChromaKeyerPlugin-second": {
+  "effect": "ofx.net.sf.openfx.ChromaKeyerPlugin",
+  "pass": "second",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 0.8999999761581421,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ChromaKeyerPlugin-start": {
+  "effect": "ofx.net.sf.openfx.ChromaKeyerPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 11.81423611111111,
+  "most": 0.03383687138557434,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Clamp-changed": {
+  "effect": "ofx.net.sf.openfx.Clamp",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Clamp-second": {
+  "effect": "ofx.net.sf.openfx.Clamp",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Clamp-start": {
+  "effect": "ofx.net.sf.openfx.Clamp",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ClipTestPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ClipTestPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ClipTestPlugin-second": {
+  "effect": "ofx.net.sf.openfx.ClipTestPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ClipTestPlugin-start": {
+  "effect": "ofx.net.sf.openfx.ClipTestPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "NatronOfxParamProcessA",
+    true,
+    false
+   ],
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorBars-changed": {
+  "effect": "ofx.net.sf.openfx.ColorBars",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ColorBars-start": {
+  "effect": "ofx.net.sf.openfx.ColorBars",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "outputComponents",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ColorCorrectPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ColorCorrectPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ColorCorrectPlugin-second": {
+  "effect": "ofx.net.sf.openfx.ColorCorrectPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorCorrectPlugin-start": {
+  "effect": "ofx.net.sf.openfx.ColorCorrectPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "range_X",
+   "range_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorLookupPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ColorLookupPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorLookupPlugin-second": {
+  "effect": "ofx.net.sf.openfx.ColorLookupPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorLookupPlugin-start": {
+  "effect": "ofx.net.sf.openfx.ColorLookupPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "range_X",
+   "range_Y",
+   "updateHistogram",
+   "setMaster",
+   "setRGB",
+   "setRGBA",
+   "setA",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorMatrixPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ColorMatrixPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ColorMatrixPlugin-second": {
+  "effect": "ofx.net.sf.openfx.ColorMatrixPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorMatrixPlugin-start": {
+  "effect": "ofx.net.sf.openfx.ColorMatrixPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorSuppress-changed": {
+  "effect": "ofx.net.sf.openfx.ColorSuppress",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ColorSuppress-second": {
+  "effect": "ofx.net.sf.openfx.ColorSuppress",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorSuppress-start": {
+  "effect": "ofx.net.sf.openfx.ColorSuppress",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ColorWheel-changed": {
+  "effect": "ofx.net.sf.openfx.ColorWheel",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ColorWheel-start": {
+  "effect": "ofx.net.sf.openfx.ColorWheel",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ConstantPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ConstantPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ConstantPlugin-start": {
+  "effect": "ofx.net.sf.openfx.ConstantPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ContactSheetOFX-changed": {
+  "effect": "ofx.net.sf.openfx.ContactSheetOFX",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 88.1875,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ContactSheetOFX-second": {
+  "effect": "ofx.net.sf.openfx.ContactSheetOFX",
+  "pass": "second",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ContactSheetOFX-start": {
+  "effect": "ofx.net.sf.openfx.ContactSheetOFX",
+  "pass": "start",
+  "not_in_natron": [
+   "resolution_X",
+   "resolution_Y",
+   "rowsColumns_X",
+   "rowsColumns_Y",
+   "frameRange_X",
+   "frameRange_Y"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CopyPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.CopyPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CopyPlugin-second": {
+  "effect": "ofx.net.sf.openfx.CopyPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CopyPlugin-start": {
+  "effect": "ofx.net.sf.openfx.CopyPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "from0",
+   "to0",
+   "from1",
+   "to1",
+   "from2",
+   "to2",
+   "from3",
+   "to3"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CopyRectanglePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.CopyRectanglePlugin",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 10.493055555555555,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CopyRectanglePlugin-second": {
+  "effect": "ofx.net.sf.openfx.CopyRectanglePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CopyRectanglePlugin-start": {
+  "effect": "ofx.net.sf.openfx.CopyRectanglePlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CornerPinMaskedPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.CornerPinMaskedPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CornerPinMaskedPlugin-second": {
+  "effect": "ofx.net.sf.openfx.CornerPinMaskedPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CornerPinMaskedPlugin-start": {
+  "effect": "ofx.net.sf.openfx.CornerPinMaskedPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "copyFrom",
+   "copyFromSingle",
+   "transform_row1_X",
+   "transform_row1_Y",
+   "transform_row1_Z",
+   "transform_row2_X",
+   "transform_row2_Y",
+   "transform_row2_Z",
+   "transform_row3_X",
+   "transform_row3_Y",
+   "transform_row3_Z",
+   "setToInputRod",
+   "copyTo",
+   "copyToSingle",
+   "setToInputFormat",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CornerPinPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.CornerPinPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CornerPinPlugin-start": {
+  "effect": "ofx.net.sf.openfx.CornerPinPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "copyFrom",
+   "copyFromSingle",
+   "transform_row1_X",
+   "transform_row1_Y",
+   "transform_row1_Z",
+   "transform_row2_X",
+   "transform_row2_Y",
+   "transform_row2_Z",
+   "transform_row3_X",
+   "transform_row3_Y",
+   "transform_row3_Z",
+   "setToInputRod",
+   "copyTo",
+   "copyToSingle",
+   "setToInputFormat",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.CropPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.CropPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.CropPlugin-start": {
+  "effect": "ofx.net.sf.openfx.CropPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Crosstalk-changed": {
+  "effect": "ofx.net.sf.openfx.Crosstalk",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Crosstalk-second": {
+  "effect": "ofx.net.sf.openfx.Crosstalk",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Crosstalk-start": {
+  "effect": "ofx.net.sf.openfx.Crosstalk",
+  "pass": "start",
+  "not_in_natron": [
+   "range_X",
+   "range_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Deinterlace-changed": {
+  "effect": "ofx.net.sf.openfx.Deinterlace",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Deinterlace-start": {
+  "effect": "ofx.net.sf.openfx.Deinterlace",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DenoiseSharpen-changed": {
+  "effect": "ofx.net.sf.openfx.DenoiseSharpen",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.DenoiseSharpen-second": {
+  "effect": "ofx.net.sf.openfx.DenoiseSharpen",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.DenoiseSharpen-start": {
+  "effect": "ofx.net.sf.openfx.DenoiseSharpen",
+  "pass": "start",
+  "not_in_natron": [
+   "analyzeNoiseLevels",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Despill-changed": {
+  "effect": "ofx.net.sf.openfx.Despill",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Despill-second": {
+  "effect": "ofx.net.sf.openfx.Despill",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Despill-start": {
+  "effect": "ofx.net.sf.openfx.Despill",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DifferencePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.DifferencePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.DifferencePlugin-second": {
+  "effect": "ofx.net.sf.openfx.DifferencePlugin",
+  "pass": "second",
+  "result": "different",
+  "wrong": 73.8125,
+  "most": 0.6381998956203461,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DifferencePlugin-start": {
+  "effect": "ofx.net.sf.openfx.DifferencePlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.DirBlur-changed": {
+  "effect": "ofx.net.sf.openfx.DirBlur",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DirBlur-second": {
+  "effect": "ofx.net.sf.openfx.DirBlur",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DirBlur-start": {
+  "effect": "ofx.net.sf.openfx.DirBlur",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "center",
+    [
+     320.0,
+     240.0
+    ],
+    [
+     53.33333333333333,
+     40.0
+    ]
+   ],
+   [
+    "target",
+    [
+     480.0,
+     240.0
+    ],
+    [
+     80.0,
+     40.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DirBlurBare-changed": {
+  "effect": "ofx.net.sf.openfx.DirBlurBare",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DirBlurBare-second": {
+  "effect": "ofx.net.sf.openfx.DirBlurBare",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DirBlurBare-start": {
+  "effect": "ofx.net.sf.openfx.DirBlurBare",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "center",
+    [
+     320.0,
+     240.0
+    ],
+    [
+     53.33333333333333,
+     40.0
+    ]
+   ],
+   [
+    "target",
+    [
+     480.0,
+     240.0
+    ],
+    [
+     80.0,
+     40.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DiscBlades-changed": {
+  "effect": "ofx.net.sf.openfx.DiscBlades",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DiscBlades-start": {
+  "effect": "ofx.net.sf.openfx.DiscBlades",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.DissolvePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.DissolvePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.DissolvePlugin-second": {
+  "effect": "ofx.net.sf.openfx.DissolvePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.DissolvePlugin-start": {
+  "effect": "ofx.net.sf.openfx.DissolvePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "Transition"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Dither-changed": {
+  "effect": "ofx.net.sf.openfx.Dither",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Dither-second": {
+  "effect": "ofx.net.sf.openfx.Dither",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Dither-start": {
+  "effect": "ofx.net.sf.openfx.Dither",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ExposurePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ExposurePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ExposurePlugin-second": {
+  "effect": "ofx.net.sf.openfx.ExposurePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ExposurePlugin-start": {
+  "effect": "ofx.net.sf.openfx.ExposurePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Fill-changed": {
+  "effect": "ofx.net.sf.openfx.Fill",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Fill-second": {
+  "effect": "ofx.net.sf.openfx.Fill",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Fill-start": {
+  "effect": "ofx.net.sf.openfx.Fill",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Flare-changed": {
+  "effect": "ofx.net.sf.openfx.Flare",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Flare-start": {
+  "effect": "ofx.net.sf.openfx.Flare",
+  "pass": "start",
+  "not_in_natron": [
+   "radius_X",
+   "radius_Y",
+   "radius_Z",
+   "presetMultiPenta",
+   "presetLgRainbow",
+   "presetBright",
+   "presetManyBright",
+   "presetSymmetry4",
+   "presetReset"
+  ],
+  "starts_differently": [
+   [
+    "position",
+    [
+     100.0,
+     300.0
+    ],
+    [
+     16.666666666666668,
+     50.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.FrameBlend-changed": {
+  "effect": "ofx.net.sf.openfx.FrameBlend",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.FrameBlend-second": {
+  "effect": "ofx.net.sf.openfx.FrameBlend",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.FrameBlend-start": {
+  "effect": "ofx.net.sf.openfx.FrameBlend",
+  "pass": "start",
+  "not_in_natron": [
+   "frameRange_X",
+   "frameRange_Y",
+   "inputRange"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.FrameHold-changed": {
+  "effect": "ofx.net.sf.openfx.FrameHold",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.FrameHold-start": {
+  "effect": "ofx.net.sf.openfx.FrameHold",
+  "pass": "start",
+  "not_in_natron": [
+   "setToCurrentFrame",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 91.90277777777777,
+  "most": 0.9549162648618221,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.FrameRange-changed": {
+  "effect": "ofx.net.sf.openfx.FrameRange",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.FrameRange-start": {
+  "effect": "ofx.net.sf.openfx.FrameRange",
+  "pass": "start",
+  "not_in_natron": [
+   "frameRange_X",
+   "frameRange_Y",
+   "reset",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.GammaPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.GammaPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.GammaPlugin-second": {
+  "effect": "ofx.net.sf.openfx.GammaPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.GammaPlugin-start": {
+  "effect": "ofx.net.sf.openfx.GammaPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Glint-changed": {
+  "effect": "ofx.net.sf.openfx.Glint",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Glint-second": {
+  "effect": "ofx.net.sf.openfx.Glint",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Glint-start": {
+  "effect": "ofx.net.sf.openfx.Glint",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.GodRays-changed": {
+  "effect": "ofx.net.sf.openfx.GodRays",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.GodRays-second": {
+  "effect": "ofx.net.sf.openfx.GodRays",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.GodRays-start": {
+  "effect": "ofx.net.sf.openfx.GodRays",
+  "pass": "start",
+  "not_in_natron": [
+   "scale_X",
+   "scale_Y",
+   "resetCenter",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.GradePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.GradePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.GradePlugin-second": {
+  "effect": "ofx.net.sf.openfx.GradePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.GradePlugin-start": {
+  "effect": "ofx.net.sf.openfx.GradePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "normalize",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.GrainPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.GrainPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.GrainPlugin-start": {
+  "effect": "ofx.net.sf.openfx.GrainPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "redSize_X",
+   "redSize_Y",
+   "greenSize_X",
+   "greenSize_Y",
+   "blueSize_X",
+   "blueSize_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSIToRGB-changed": {
+  "effect": "ofx.net.sf.openfx.HSIToRGB",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSIToRGB-second": {
+  "effect": "ofx.net.sf.openfx.HSIToRGB",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSIToRGB-start": {
+  "effect": "ofx.net.sf.openfx.HSIToRGB",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSLToRGB-changed": {
+  "effect": "ofx.net.sf.openfx.HSLToRGB",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSLToRGB-second": {
+  "effect": "ofx.net.sf.openfx.HSLToRGB",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSLToRGB-start": {
+  "effect": "ofx.net.sf.openfx.HSLToRGB",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSVToRGB-changed": {
+  "effect": "ofx.net.sf.openfx.HSVToRGB",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSVToRGB-second": {
+  "effect": "ofx.net.sf.openfx.HSVToRGB",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSVToRGB-start": {
+  "effect": "ofx.net.sf.openfx.HSVToRGB",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSVToolPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.HSVToolPlugin",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 99.65625,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSVToolPlugin-second": {
+  "effect": "ofx.net.sf.openfx.HSVToolPlugin",
+  "pass": "second",
+  "result": "different",
+  "wrong": 50.0,
+  "most": 0.5,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HSVToolPlugin-start": {
+  "effect": "ofx.net.sf.openfx.HSVToolPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "setSrcFromRectangle",
+   "hueRange_X",
+   "hueRange_Y",
+   "saturationRange_X",
+   "saturationRange_Y",
+   "brightnessRange_X",
+   "brightnessRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Histogram-changed": {
+  "effect": "ofx.net.sf.openfx.Histogram",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Histogram-second": {
+  "effect": "ofx.net.sf.openfx.Histogram",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Histogram-start": {
+  "effect": "ofx.net.sf.openfx.Histogram",
+  "pass": "start",
+  "not_in_natron": [
+   "inputRange_X",
+   "inputRange_Y",
+   "inputRange_Z",
+   "outputRange_X",
+   "outputRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.HueCorrect-changed": {
+  "effect": "ofx.net.sf.openfx.HueCorrect",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.HueCorrect-second": {
+  "effect": "ofx.net.sf.openfx.HueCorrect",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.HueCorrect-start": {
+  "effect": "ofx.net.sf.openfx.HueCorrect",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.HueKeyer-changed": {
+  "effect": "ofx.net.sf.openfx.HueKeyer",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 43.182291666666664,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HueKeyer-start": {
+  "effect": "ofx.net.sf.openfx.HueKeyer",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 43.182291666666664,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HueShift-changed": {
+  "effect": "ofx.net.sf.openfx.HueShift",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.HueShift-second": {
+  "effect": "ofx.net.sf.openfx.HueShift",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.HueShift-start": {
+  "effect": "ofx.net.sf.openfx.HueShift",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.IDistort-changed": {
+  "effect": "ofx.net.sf.openfx.IDistort",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.IDistort-second": {
+  "effect": "ofx.net.sf.openfx.IDistort",
+  "pass": "second",
+  "result": "different",
+  "wrong": 50.486111111111114,
+  "most": 0.25,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.IDistort-start": {
+  "effect": "ofx.net.sf.openfx.IDistort",
+  "pass": "start",
+  "not_in_natron": [
+   "uvOffset_X",
+   "uvOffset_Y",
+   "uvScale_X",
+   "uvScale_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "useRoD",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ImageStatistics-changed": {
+  "effect": "ofx.net.sf.openfx.ImageStatistics",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ImageStatistics-start": {
+  "effect": "ofx.net.sf.openfx.ImageStatistics",
+  "pass": "start",
+  "not_in_natron": [
+   "frameRange_X",
+   "frameRange_Y",
+   "inputRange",
+   "analyzeFrame",
+   "analyzeSequence",
+   "clearFrame",
+   "clearSequence",
+   "analyzeFrameHSVL",
+   "analyzeSequenceHSVL",
+   "clearFrameHSVL",
+   "clearSequenceHSVL",
+   "analyzeFrameLuma",
+   "analyzeSequenceLuma",
+   "clearFrameLuma",
+   "clearSequenceLuma",
+   "analyzeFrameAutoCrop",
+   "analyzeSequenceAutoCrop",
+   "clearFrameAutoCrop",
+   "clearSequenceAutoCrop"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Invert-changed": {
+  "effect": "ofx.net.sf.openfx.Invert",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Invert-second": {
+  "effect": "ofx.net.sf.openfx.Invert",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Invert-start": {
+  "effect": "ofx.net.sf.openfx.Invert",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.KeyMix-changed": {
+  "effect": "ofx.net.sf.openfx.KeyMix",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.KeyMix-second": {
+  "effect": "ofx.net.sf.openfx.KeyMix",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.KeyMix-start": {
+  "effect": "ofx.net.sf.openfx.KeyMix",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.KeyerPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.KeyerPlugin",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.KeyerPlugin-second": {
+  "effect": "ofx.net.sf.openfx.KeyerPlugin",
+  "pass": "second",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.KeyerPlugin-start": {
+  "effect": "ofx.net.sf.openfx.KeyerPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 100.0,
+  "most": 0.7516337633132935,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LabToRGB709-changed": {
+  "effect": "ofx.net.sf.openfx.LabToRGB709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LabToRGB709-second": {
+  "effect": "ofx.net.sf.openfx.LabToRGB709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LabToRGB709-start": {
+  "effect": "ofx.net.sf.openfx.LabToRGB709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LabToXYZ-changed": {
+  "effect": "ofx.net.sf.openfx.LabToXYZ",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LabToXYZ-second": {
+  "effect": "ofx.net.sf.openfx.LabToXYZ",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LabToXYZ-start": {
+  "effect": "ofx.net.sf.openfx.LabToXYZ",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LayerContactSheetOFX-changed": {
+  "effect": "ofx.net.sf.openfx.LayerContactSheetOFX",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 90.65625,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LayerContactSheetOFX-start": {
+  "effect": "ofx.net.sf.openfx.LayerContactSheetOFX",
+  "pass": "start",
+  "not_in_natron": [
+   "resolution_X",
+   "resolution_Y",
+   "rowsColumns_X",
+   "rowsColumns_Y"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LayerRename-changed": {
+  "effect": "ofx.net.sf.openfx.LayerRename",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.LayerRename-start": {
+  "effect": "ofx.net.sf.openfx.LayerRename",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.LensDistortion-changed": {
+  "effect": "ofx.net.sf.openfx.LensDistortion",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 66.82291666666667,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.LensDistortion-second": {
+  "effect": "ofx.net.sf.openfx.LensDistortion",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.LensDistortion-start": {
+  "effect": "ofx.net.sf.openfx.LensDistortion",
+  "pass": "start",
+  "not_in_natron": [
+   "center_X",
+   "center_Y",
+   "asymmetricDistortion_X",
+   "asymmetricDistortion_Y",
+   "pfReload",
+   "pfP_X",
+   "pfP_Y",
+   "recenter",
+   "NatronParamFormatChoice",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "direction",
+    1,
+    0
+   ],
+   [
+    "useRoD",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Log2Lin-changed": {
+  "effect": "ofx.net.sf.openfx.Log2Lin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Log2Lin-second": {
+  "effect": "ofx.net.sf.openfx.Log2Lin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Log2Lin-start": {
+  "effect": "ofx.net.sf.openfx.Log2Lin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MatchGrade-changed": {
+  "effect": "ofx.net.sf.openfx.MatchGrade",
+  "pass": "changed",
+  "helper_error": "net.sf.openfx.MatchGrade refused to create an instance (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.MatchGrade-second": {
+  "effect": "ofx.net.sf.openfx.MatchGrade",
+  "pass": "second",
+  "helper_error": "net.sf.openfx.MatchGrade refused to create an instance (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.MatchGrade-start": {
+  "effect": "ofx.net.sf.openfx.MatchGrade",
+  "pass": "start",
+  "not_in_natron": [
+   "alignTargetToSource",
+   "alignScale_X",
+   "alignScale_Y",
+   "addSourceRefFrame",
+   "deleteSourceRefFrame",
+   "addTargetRefFrame",
+   "deleteTargetRefFrame",
+   "analyzeRefFrames",
+   "calculateCDL",
+   "writelut",
+   "importLut"
+  ],
+  "starts_differently": [],
+  "helper_error": "net.sf.openfx.MatchGrade refused to create an instance (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.MatteMonitorPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.MatteMonitorPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MatteMonitorPlugin-start": {
+  "effect": "ofx.net.sf.openfx.MatteMonitorPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeDifference-changed": {
+  "effect": "ofx.net.sf.openfx.MergeDifference",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeDifference-second": {
+  "effect": "ofx.net.sf.openfx.MergeDifference",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeDifference-start": {
+  "effect": "ofx.net.sf.openfx.MergeDifference",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeIn-changed": {
+  "effect": "ofx.net.sf.openfx.MergeIn",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeIn-second": {
+  "effect": "ofx.net.sf.openfx.MergeIn",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeIn-start": {
+  "effect": "ofx.net.sf.openfx.MergeIn",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMatte-changed": {
+  "effect": "ofx.net.sf.openfx.MergeMatte",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeMatte-second": {
+  "effect": "ofx.net.sf.openfx.MergeMatte",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMatte-start": {
+  "effect": "ofx.net.sf.openfx.MergeMatte",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeMax-changed": {
+  "effect": "ofx.net.sf.openfx.MergeMax",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeMax-second": {
+  "effect": "ofx.net.sf.openfx.MergeMax",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMax-start": {
+  "effect": "ofx.net.sf.openfx.MergeMax",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeMin-changed": {
+  "effect": "ofx.net.sf.openfx.MergeMin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMin-second": {
+  "effect": "ofx.net.sf.openfx.MergeMin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMin-start": {
+  "effect": "ofx.net.sf.openfx.MergeMin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMultiply-changed": {
+  "effect": "ofx.net.sf.openfx.MergeMultiply",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMultiply-second": {
+  "effect": "ofx.net.sf.openfx.MergeMultiply",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeMultiply-start": {
+  "effect": "ofx.net.sf.openfx.MergeMultiply",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeOut-changed": {
+  "effect": "ofx.net.sf.openfx.MergeOut",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeOut-second": {
+  "effect": "ofx.net.sf.openfx.MergeOut",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeOut-start": {
+  "effect": "ofx.net.sf.openfx.MergeOut",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.MergePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergePlugin-second": {
+  "effect": "ofx.net.sf.openfx.MergePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergePlugin-start": {
+  "effect": "ofx.net.sf.openfx.MergePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergePlus-changed": {
+  "effect": "ofx.net.sf.openfx.MergePlus",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergePlus-second": {
+  "effect": "ofx.net.sf.openfx.MergePlus",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergePlus-start": {
+  "effect": "ofx.net.sf.openfx.MergePlus",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeRoto-changed": {
+  "effect": "ofx.net.sf.openfx.MergeRoto",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeRoto-second": {
+  "effect": "ofx.net.sf.openfx.MergeRoto",
+  "pass": "second",
+  "result": "different",
+  "wrong": 68.64583333333333,
+  "most": 0.8099999651312828,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeRoto-start": {
+  "effect": "ofx.net.sf.openfx.MergeRoto",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeScreen-changed": {
+  "effect": "ofx.net.sf.openfx.MergeScreen",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MergeScreen-second": {
+  "effect": "ofx.net.sf.openfx.MergeScreen",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MergeScreen-start": {
+  "effect": "ofx.net.sf.openfx.MergeScreen",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MinColor-changed": {
+  "effect": "ofx.net.sf.openfx.MinColor",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MinColor-second": {
+  "effect": "ofx.net.sf.openfx.MinColor",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MinColor-start": {
+  "effect": "ofx.net.sf.openfx.MinColor",
+  "pass": "start",
+  "not_in_natron": [
+   "findPixelDelta",
+   "findPixelDeltaSequence"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Mirror-changed": {
+  "effect": "ofx.net.sf.openfx.Mirror",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Mirror-start": {
+  "effect": "ofx.net.sf.openfx.Mirror",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MultiplyPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.MultiplyPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.MultiplyPlugin-second": {
+  "effect": "ofx.net.sf.openfx.MultiplyPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.MultiplyPlugin-start": {
+  "effect": "ofx.net.sf.openfx.MultiplyPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.NoOpPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.NoOpPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.NoOpPlugin-start": {
+  "effect": "ofx.net.sf.openfx.NoOpPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "clipInfo",
+   "hostInfo"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.NoTimeBlurPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.NoTimeBlurPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.NoTimeBlurPlugin-start": {
+  "effect": "ofx.net.sf.openfx.NoTimeBlurPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Noise-changed": {
+  "effect": "ofx.net.sf.openfx.Noise",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Noise-start": {
+  "effect": "ofx.net.sf.openfx.Noise",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "outputComponents",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "different",
+  "wrong": 98.95659722222223,
+  "most": 0.9999986214097589,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.NoisePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.NoisePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.NoisePlugin-second": {
+  "effect": "ofx.net.sf.openfx.NoisePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.NoisePlugin-start": {
+  "effect": "ofx.net.sf.openfx.NoisePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "noiseSize_X",
+   "noiseSize_Y",
+   "period_X",
+   "period_Y",
+   "period_Z",
+   "transformScale_X",
+   "transformScale_Y",
+   "transformResetCenter",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "p1",
+    [
+     100.0,
+     400.0
+    ],
+    [
+     16.666666666666668,
+     66.66666666666666
+    ]
+   ],
+   [
+    "p0",
+    [
+     100.0,
+     100.0
+    ],
+    [
+     16.666666666666668,
+     16.66666666666666
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.PIK-changed": {
+  "effect": "ofx.net.sf.openfx.PIK",
+  "pass": "changed",
+  "natron_error": "no picture",
+  "helper_error": "PIK: render failed (failed): Clean plate (C input) is required but not available or not connected",
+  "result": "both fail"
+ },
+ "ofx.net.sf.openfx.PIK-second": {
+  "effect": "ofx.net.sf.openfx.PIK",
+  "pass": "second",
+  "result": "different",
+  "wrong": 99.99826388888889,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.PIK-start": {
+  "effect": "ofx.net.sf.openfx.PIK",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "natron_error": "no picture",
+  "helper_error": "PIK: render failed (failed): Clean plate (C input) is required but not available or not connected",
+  "result": "both fail"
+ },
+ "ofx.net.sf.openfx.PLogLin-changed": {
+  "effect": "ofx.net.sf.openfx.PLogLin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.PLogLin-second": {
+  "effect": "ofx.net.sf.openfx.PLogLin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.PLogLin-start": {
+  "effect": "ofx.net.sf.openfx.PLogLin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Position-changed": {
+  "effect": "ofx.net.sf.openfx.Position",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Position-start": {
+  "effect": "ofx.net.sf.openfx.Position",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Premult-changed": {
+  "effect": "ofx.net.sf.openfx.Premult",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Premult-start": {
+  "effect": "ofx.net.sf.openfx.Premult",
+  "pass": "start",
+  "not_in_natron": [
+   "clipInfo",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Quantize-changed": {
+  "effect": "ofx.net.sf.openfx.Quantize",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Quantize-second": {
+  "effect": "ofx.net.sf.openfx.Quantize",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Quantize-start": {
+  "effect": "ofx.net.sf.openfx.Quantize",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGB709ToLab-changed": {
+  "effect": "ofx.net.sf.openfx.RGB709ToLab",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGB709ToLab-second": {
+  "effect": "ofx.net.sf.openfx.RGB709ToLab",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGB709ToLab-start": {
+  "effect": "ofx.net.sf.openfx.RGB709ToLab",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGB709ToXYZ-changed": {
+  "effect": "ofx.net.sf.openfx.RGB709ToXYZ",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGB709ToXYZ-second": {
+  "effect": "ofx.net.sf.openfx.RGB709ToXYZ",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGB709ToXYZ-start": {
+  "effect": "ofx.net.sf.openfx.RGB709ToXYZ",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSI-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToHSI",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSI-second": {
+  "effect": "ofx.net.sf.openfx.RGBToHSI",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSI-start": {
+  "effect": "ofx.net.sf.openfx.RGBToHSI",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSL-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToHSL",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSL-second": {
+  "effect": "ofx.net.sf.openfx.RGBToHSL",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSL-start": {
+  "effect": "ofx.net.sf.openfx.RGBToHSL",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSV-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToHSV",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSV-second": {
+  "effect": "ofx.net.sf.openfx.RGBToHSV",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToHSV-start": {
+  "effect": "ofx.net.sf.openfx.RGBToHSV",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYCbCr601-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYCbCr601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYCbCr601-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYCbCr601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYCbCr601-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYCbCr601",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYCbCr709-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYCbCr709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYCbCr709-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYCbCr709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYCbCr709-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYCbCr709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYDbDr-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYDbDr",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYDbDr-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYDbDr",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYDbDr-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYDbDr",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYIQ-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYIQ",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYIQ-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYIQ",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYIQ-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYIQ",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYPbPr601-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYPbPr601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYPbPr601-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYPbPr601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYPbPr601-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYPbPr601",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYPbPr709-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYPbPr709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYPbPr709-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYPbPr709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYPbPr709-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYPbPr709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYUV601-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYUV601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYUV601-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYUV601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYUV601-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYUV601",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYUV709-changed": {
+  "effect": "ofx.net.sf.openfx.RGBToYUV709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYUV709-second": {
+  "effect": "ofx.net.sf.openfx.RGBToYUV709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RGBToYUV709-start": {
+  "effect": "ofx.net.sf.openfx.RGBToYUV709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Radial-changed": {
+  "effect": "ofx.net.sf.openfx.Radial",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Radial-second": {
+  "effect": "ofx.net.sf.openfx.Radial",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Radial-start": {
+  "effect": "ofx.net.sf.openfx.Radial",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Ramp-changed": {
+  "effect": "ofx.net.sf.openfx.Ramp",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Ramp-second": {
+  "effect": "ofx.net.sf.openfx.Ramp",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Ramp-start": {
+  "effect": "ofx.net.sf.openfx.Ramp",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "point0",
+    [
+     100.0,
+     100.0
+    ],
+    [
+     16.666666666666668,
+     16.66666666666666
+    ]
+   ],
+   [
+    "point1",
+    [
+     100.0,
+     200.0
+    ],
+    [
+     16.666666666666668,
+     33.33333333333332
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Rectangle-changed": {
+  "effect": "ofx.net.sf.openfx.Rectangle",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Rectangle-second": {
+  "effect": "ofx.net.sf.openfx.Rectangle",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Rectangle-start": {
+  "effect": "ofx.net.sf.openfx.Rectangle",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Reformat-changed": {
+  "effect": "ofx.net.sf.openfx.Reformat",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Reformat-start": {
+  "effect": "ofx.net.sf.openfx.Reformat",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice",
+   "boxSize_X",
+   "boxSize_Y",
+   "reformatScale_X",
+   "reformatScale_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "useRoD",
+    false,
+    true
+   ],
+   [
+    "reformatScaleUniform",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Retime-changed": {
+  "effect": "ofx.net.sf.openfx.Retime",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 100.0,
+  "most": 0.9629897195845842,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Retime-start": {
+  "effect": "ofx.net.sf.openfx.Retime",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Retime.retimer-changed": {
+  "effect": "ofx.net.sf.openfx.Retime.retimer",
+  "pass": "changed",
+  "natron_error": "Natron has no such effect",
+  "result": "Natron fails"
+ },
+ "ofx.net.sf.openfx.Retime.retimer-start": {
+  "effect": "ofx.net.sf.openfx.Retime.retimer",
+  "pass": "start",
+  "natron_error": "Natron has no such effect",
+  "result": "Natron fails"
+ },
+ "ofx.net.sf.openfx.RolloffContrast-changed": {
+  "effect": "ofx.net.sf.openfx.RolloffContrast",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.RolloffContrast-second": {
+  "effect": "ofx.net.sf.openfx.RolloffContrast",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.RolloffContrast-start": {
+  "effect": "ofx.net.sf.openfx.RolloffContrast",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.RotoPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.RotoPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.RotoPlugin-second": {
+  "effect": "ofx.net.sf.openfx.RotoPlugin",
+  "pass": "second",
+  "result": "not comparable",
+  "natron_error": "Natron offers no second picture here"
+ },
+ "ofx.net.sf.openfx.RotoPlugin-start": {
+  "effect": "ofx.net.sf.openfx.RotoPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "clipType",
+   "replace"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.STMap-changed": {
+  "effect": "ofx.net.sf.openfx.STMap",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.STMap-second": {
+  "effect": "ofx.net.sf.openfx.STMap",
+  "pass": "second",
+  "result": "different",
+  "wrong": 55.729166666666664,
+  "most": 0.25,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.STMap-start": {
+  "effect": "ofx.net.sf.openfx.STMap",
+  "pass": "start",
+  "not_in_natron": [
+   "uvOffset_X",
+   "uvOffset_Y",
+   "uvScale_X",
+   "uvScale_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "black_outside",
+    false,
+    true
+   ],
+   [
+    "useRoD",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Sampler-changed": {
+  "effect": "ofx.net.sf.openfx.Sampler",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Sampler-start": {
+  "effect": "ofx.net.sf.openfx.Sampler",
+  "pass": "start",
+  "not_in_natron": [
+   "sampleCurrent",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.SaturationPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.SaturationPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SaturationPlugin-second": {
+  "effect": "ofx.net.sf.openfx.SaturationPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.SaturationPlugin-start": {
+  "effect": "ofx.net.sf.openfx.SaturationPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ScreenKeyer-changed": {
+  "effect": "ofx.net.sf.openfx.ScreenKeyer",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 28.02951388888889,
+  "most": 0.43820738792419434,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ScreenKeyer-second": {
+  "effect": "ofx.net.sf.openfx.ScreenKeyer",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ScreenKeyer-start": {
+  "effect": "ofx.net.sf.openfx.ScreenKeyer",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.SectorStar-changed": {
+  "effect": "ofx.net.sf.openfx.SectorStar",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SectorStar-start": {
+  "effect": "ofx.net.sf.openfx.SectorStar",
+  "pass": "start",
+  "not_in_natron": [
+   "recenter",
+   "NatronParamFormatChoice",
+   "transformScale_X",
+   "transformScale_Y",
+   "transformResetCenter",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.ShufflePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.ShufflePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.ShufflePlugin-start": {
+  "effect": "ofx.net.sf.openfx.ShufflePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "clipInfo",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "outputR",
+    6,
+    0
+   ],
+   [
+    "outputG",
+    7,
+    1
+   ],
+   [
+    "outputB",
+    8,
+    2
+   ],
+   [
+    "outputA",
+    9,
+    3
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.SlitScan-changed": {
+  "effect": "ofx.net.sf.openfx.SlitScan",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 14.237847222222221,
+  "most": 1.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SlitScan-second": {
+  "effect": "ofx.net.sf.openfx.SlitScan",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SlitScan-start": {
+  "effect": "ofx.net.sf.openfx.SlitScan",
+  "pass": "start",
+  "not_in_natron": [
+   "frameRange_X",
+   "frameRange_Y"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SoftClip-changed": {
+  "effect": "ofx.net.sf.openfx.SoftClip",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SoftClip-second": {
+  "effect": "ofx.net.sf.openfx.SoftClip",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.SoftClip-start": {
+  "effect": "ofx.net.sf.openfx.SoftClip",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Solid-changed": {
+  "effect": "ofx.net.sf.openfx.Solid",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Solid-start": {
+  "effect": "ofx.net.sf.openfx.Solid",
+  "pass": "start",
+  "not_in_natron": [
+   "outputComponents",
+   "recenter",
+   "NatronParamFormatChoice",
+   "frameRange_X",
+   "frameRange_Y",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Sparkles-changed": {
+  "effect": "ofx.net.sf.openfx.Sparkles",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Sparkles-start": {
+  "effect": "ofx.net.sf.openfx.Sparkles",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "position",
+    [
+     700.0,
+     600.0
+    ],
+    [
+     116.66666666666666,
+     100.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.SpriteSheet-changed": {
+  "effect": "ofx.net.sf.openfx.SpriteSheet",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.SpriteSheet-start": {
+  "effect": "ofx.net.sf.openfx.SpriteSheet",
+  "pass": "start",
+  "not_in_natron": [
+   "spriteSize_X",
+   "spriteSize_Y",
+   "spriteRange_X",
+   "spriteRange_Y"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Threshold-changed": {
+  "effect": "ofx.net.sf.openfx.Threshold",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Threshold-start": {
+  "effect": "ofx.net.sf.openfx.Threshold",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.TimeBlur-changed": {
+  "effect": "ofx.net.sf.openfx.TimeBlur",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.TimeBlur-start": {
+  "effect": "ofx.net.sf.openfx.TimeBlur",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.TimeDissolvePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.TimeDissolvePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TimeDissolvePlugin-second": {
+  "effect": "ofx.net.sf.openfx.TimeDissolvePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TimeDissolvePlugin-start": {
+  "effect": "ofx.net.sf.openfx.TimeDissolvePlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Toe-changed": {
+  "effect": "ofx.net.sf.openfx.Toe",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.Toe-second": {
+  "effect": "ofx.net.sf.openfx.Toe",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Toe-start": {
+  "effect": "ofx.net.sf.openfx.Toe",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TrackerPM-changed": {
+  "effect": "ofx.net.sf.openfx.TrackerPM",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TrackerPM-second": {
+  "effect": "ofx.net.sf.openfx.TrackerPM",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TrackerPM-start": {
+  "effect": "ofx.net.sf.openfx.TrackerPM",
+  "pass": "start",
+  "not_in_natron": [
+   "trackBackward",
+   "trackPrevious",
+   "trackNext",
+   "trackForward"
+  ],
+  "starts_differently": [
+   [
+    "patternBoxBtmLeft",
+    [
+     -15.0,
+     -15.0
+    ],
+    [
+     -2.5,
+     -2.499999999999991
+    ]
+   ],
+   [
+    "patternBoxTopRight",
+    [
+     15.0,
+     15.0
+    ],
+    [
+     2.5,
+     2.499999999999991
+    ]
+   ],
+   [
+    "searchBoxBtmLeft",
+    [
+     -25.0,
+     -25.0
+    ],
+    [
+     -4.166666666666667,
+     -4.166666666666665
+    ]
+   ],
+   [
+    "searchBoxTopRight",
+    [
+     25.0,
+     25.0
+    ],
+    [
+     4.166666666666667,
+     4.166666666666665
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TransformMaskedPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.TransformMaskedPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.TransformMaskedPlugin-second": {
+  "effect": "ofx.net.sf.openfx.TransformMaskedPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TransformMaskedPlugin-start": {
+  "effect": "ofx.net.sf.openfx.TransformMaskedPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "scale_X",
+   "scale_Y",
+   "resetCenter",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.TransformPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.TransformPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.TransformPlugin-start": {
+  "effect": "ofx.net.sf.openfx.TransformPlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "scale_X",
+   "scale_Y",
+   "resetCenter",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Unpremult-changed": {
+  "effect": "ofx.net.sf.openfx.Unpremult",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.Unpremult-start": {
+  "effect": "ofx.net.sf.openfx.Unpremult",
+  "pass": "start",
+  "not_in_natron": [
+   "clipInfo",
+   "ofx_secret_state"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.VectorBlur-changed": {
+  "effect": "ofx.net.sf.openfx.VectorBlur",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.VectorBlur-second": {
+  "effect": "ofx.net.sf.openfx.VectorBlur",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.VectorBlur-start": {
+  "effect": "ofx.net.sf.openfx.VectorBlur",
+  "pass": "start",
+  "not_in_natron": [
+   "uvOffset_X",
+   "uvOffset_Y",
+   "motionAmount_X",
+   "motionAmount_Y",
+   "growBbox_X",
+   "growBbox_Y"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.VectorToColorPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.VectorToColorPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.VectorToColorPlugin-start": {
+  "effect": "ofx.net.sf.openfx.VectorToColorPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.WhiteBalance-changed": {
+  "effect": "ofx.net.sf.openfx.WhiteBalance",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.WhiteBalance-second": {
+  "effect": "ofx.net.sf.openfx.WhiteBalance",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.WhiteBalance-start": {
+  "effect": "ofx.net.sf.openfx.WhiteBalance",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.XYZToLab-changed": {
+  "effect": "ofx.net.sf.openfx.XYZToLab",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToLab-second": {
+  "effect": "ofx.net.sf.openfx.XYZToLab",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToLab-start": {
+  "effect": "ofx.net.sf.openfx.XYZToLab",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToRGB709-changed": {
+  "effect": "ofx.net.sf.openfx.XYZToRGB709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToRGB709-second": {
+  "effect": "ofx.net.sf.openfx.XYZToRGB709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToRGB709-start": {
+  "effect": "ofx.net.sf.openfx.XYZToRGB709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToxyY-changed": {
+  "effect": "ofx.net.sf.openfx.XYZToxyY",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToxyY-second": {
+  "effect": "ofx.net.sf.openfx.XYZToxyY",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.XYZToxyY-start": {
+  "effect": "ofx.net.sf.openfx.XYZToxyY",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YCbCrToRGB601-changed": {
+  "effect": "ofx.net.sf.openfx.YCbCrToRGB601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YCbCrToRGB601-second": {
+  "effect": "ofx.net.sf.openfx.YCbCrToRGB601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YCbCrToRGB601-start": {
+  "effect": "ofx.net.sf.openfx.YCbCrToRGB601",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YCbCrToRGB709-changed": {
+  "effect": "ofx.net.sf.openfx.YCbCrToRGB709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YCbCrToRGB709-second": {
+  "effect": "ofx.net.sf.openfx.YCbCrToRGB709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YCbCrToRGB709-start": {
+  "effect": "ofx.net.sf.openfx.YCbCrToRGB709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YDbDrToRGB-changed": {
+  "effect": "ofx.net.sf.openfx.YDbDrToRGB",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YDbDrToRGB-second": {
+  "effect": "ofx.net.sf.openfx.YDbDrToRGB",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YDbDrToRGB-start": {
+  "effect": "ofx.net.sf.openfx.YDbDrToRGB",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YIQToRGB-changed": {
+  "effect": "ofx.net.sf.openfx.YIQToRGB",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YIQToRGB-second": {
+  "effect": "ofx.net.sf.openfx.YIQToRGB",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YIQToRGB-start": {
+  "effect": "ofx.net.sf.openfx.YIQToRGB",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YPbPrToRGB601-changed": {
+  "effect": "ofx.net.sf.openfx.YPbPrToRGB601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YPbPrToRGB601-second": {
+  "effect": "ofx.net.sf.openfx.YPbPrToRGB601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YPbPrToRGB601-start": {
+  "effect": "ofx.net.sf.openfx.YPbPrToRGB601",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YPbPrToRGB709-changed": {
+  "effect": "ofx.net.sf.openfx.YPbPrToRGB709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YPbPrToRGB709-second": {
+  "effect": "ofx.net.sf.openfx.YPbPrToRGB709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YPbPrToRGB709-start": {
+  "effect": "ofx.net.sf.openfx.YPbPrToRGB709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YUVToRGB601-changed": {
+  "effect": "ofx.net.sf.openfx.YUVToRGB601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YUVToRGB601-second": {
+  "effect": "ofx.net.sf.openfx.YUVToRGB601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YUVToRGB601-start": {
+  "effect": "ofx.net.sf.openfx.YUVToRGB601",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YUVToRGB709-changed": {
+  "effect": "ofx.net.sf.openfx.YUVToRGB709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YUVToRGB709-second": {
+  "effect": "ofx.net.sf.openfx.YUVToRGB709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.YUVToRGB709-start": {
+  "effect": "ofx.net.sf.openfx.YUVToRGB709",
+  "pass": "start",
+  "not_in_natron": [
+   "ofx_secret_state"
+  ],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.anaglyphPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.anaglyphPlugin",
+  "pass": "changed",
+  "helper_error": "AnaglyphOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.anaglyphPlugin-start": {
+  "effect": "ofx.net.sf.openfx.anaglyphPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "AnaglyphOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.joinViewsPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.joinViewsPlugin",
+  "pass": "changed",
+  "helper_error": "JoinViewsOFX: identity clip Left has no image",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.joinViewsPlugin-second": {
+  "effect": "ofx.net.sf.openfx.joinViewsPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.joinViewsPlugin-start": {
+  "effect": "ofx.net.sf.openfx.joinViewsPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "JoinViewsOFX: identity clip Left has no image",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.mixViewsPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.mixViewsPlugin",
+  "pass": "changed",
+  "helper_error": "MixViewsOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.mixViewsPlugin-start": {
+  "effect": "ofx.net.sf.openfx.mixViewsPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "MixViewsOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.oneViewPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.oneViewPlugin",
+  "pass": "changed",
+  "helper_error": "OneViewOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.oneViewPlugin-start": {
+  "effect": "ofx.net.sf.openfx.oneViewPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "OneViewOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.reConvergePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.reConvergePlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.reConvergePlugin-second": {
+  "effect": "ofx.net.sf.openfx.reConvergePlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.reConvergePlugin-start": {
+  "effect": "ofx.net.sf.openfx.reConvergePlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.sideBySidePlugin-changed": {
+  "effect": "ofx.net.sf.openfx.sideBySidePlugin",
+  "pass": "changed",
+  "helper_error": "SideBySideOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.sideBySidePlugin-start": {
+  "effect": "ofx.net.sf.openfx.sideBySidePlugin",
+  "pass": "start",
+  "not_in_natron": [
+   "swap"
+  ],
+  "starts_differently": [],
+  "helper_error": "SideBySideOFX: render failed (unsupported)",
+  "result": "helper fails"
+ },
+ "ofx.net.sf.openfx.switchPlugin-changed": {
+  "effect": "ofx.net.sf.openfx.switchPlugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.switchPlugin-second": {
+  "effect": "ofx.net.sf.openfx.switchPlugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.switchPlugin-start": {
+  "effect": "ofx.net.sf.openfx.switchPlugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.timeOffset-changed": {
+  "effect": "ofx.net.sf.openfx.timeOffset",
+  "pass": "changed",
+  "result": "different",
+  "wrong": 99.19444444444444,
+  "most": 0.9793814420700073,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.timeOffset-start": {
+  "effect": "ofx.net.sf.openfx.timeOffset",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "ofx.net.sf.openfx.xyYToXYZ-changed": {
+  "effect": "ofx.net.sf.openfx.xyYToXYZ",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.xyYToXYZ-second": {
+  "effect": "ofx.net.sf.openfx.xyYToXYZ",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.net.sf.openfx.xyYToXYZ-start": {
+  "effect": "ofx.net.sf.openfx.xyYToXYZ",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.wtf.vala_NtscRs-changed": {
+  "effect": "ofx.wtf.vala_NtscRs",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "ofx.wtf.vala_NtscRs-start": {
+  "effect": "ofx.wtf.vala_NtscRs",
+  "pass": "start",
+  "not_in_natron": [
+   "load_preset",
+   "save_preset",
+   "36",
+   "30",
+   "46",
+   "38",
+   "0",
+   "1",
+   "52",
+   "4",
+   "53",
+   "54",
+   "6",
+   "34",
+   "33",
+   "45",
+   "11",
+   "12",
+   "13",
+   "14",
+   "49",
+   "50",
+   "51",
+   "15",
+   "16",
+   "17",
+   "18",
+   "35",
+   "31",
+   "19",
+   "20",
+   "21",
+   "22",
+   "55",
+   "57",
+   "56",
+   "58",
+   "42",
+   "5",
+   "43",
+   "44",
+   "37",
+   "7",
+   "8",
+   "9",
+   "23",
+   "24",
+   "26",
+   "47",
+   "27",
+   "48",
+   "39",
+   "28",
+   "29",
+   "40",
+   "41",
+   "25",
+   "10",
+   "61",
+   "32",
+   "59",
+   "60"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ }
+}

@@ -1,0 +1,4231 @@
+{
+ "net.sf.openfx.addmix-changed": {
+  "effect": "net.sf.openfx.addmix",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.addmix-second": {
+  "effect": "net.sf.openfx.addmix",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.addmix-start": {
+  "effect": "net.sf.openfx.addmix",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.addplugin-changed": {
+  "effect": "net.sf.openfx.addplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.addplugin-second": {
+  "effect": "net.sf.openfx.addplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.addplugin-start": {
+  "effect": "net.sf.openfx.addplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.adjustrodplugin-changed": {
+  "effect": "net.sf.openfx.adjustrodplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.adjustrodplugin-start": {
+  "effect": "net.sf.openfx.adjustrodplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "addPixels",
+    [
+     25.0,
+     25.0
+    ],
+    [
+     4.166666666666667,
+     4.166666666666666
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.anaglyphplugin-changed": {
+  "effect": "net.sf.openfx.anaglyphplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.anaglyphplugin-start": {
+  "effect": "net.sf.openfx.anaglyphplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.appendclip-changed": {
+  "effect": "net.sf.openfx.appendclip",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.appendclip-second": {
+  "effect": "net.sf.openfx.appendclip",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.appendclip-start": {
+  "effect": "net.sf.openfx.appendclip",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "lastFrame",
+    480,
+    0.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.card3d-changed": {
+  "effect": "net.sf.openfx.card3d",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.card3d-start": {
+  "effect": "net.sf.openfx.card3d",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.checkerboardplugin-changed": {
+  "effect": "net.sf.openfx.checkerboardplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.checkerboardplugin-start": {
+  "effect": "net.sf.openfx.checkerboardplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ],
+   [
+    "boxSize",
+    [
+     64.0,
+     64.0
+    ],
+    [
+     10.666666666666666,
+     10.666666666666668
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.chromakeyerplugin-changed": {
+  "effect": "net.sf.openfx.chromakeyerplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.chromakeyerplugin-second": {
+  "effect": "net.sf.openfx.chromakeyerplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.chromakeyerplugin-start": {
+  "effect": "net.sf.openfx.chromakeyerplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.clamp-changed": {
+  "effect": "net.sf.openfx.clamp",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.clamp-second": {
+  "effect": "net.sf.openfx.clamp",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.clamp-start": {
+  "effect": "net.sf.openfx.clamp",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cliptestplugin-changed": {
+  "effect": "net.sf.openfx.cliptestplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.cliptestplugin-second": {
+  "effect": "net.sf.openfx.cliptestplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cliptestplugin-start": {
+  "effect": "net.sf.openfx.cliptestplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "NatronOfxParamProcessA",
+    true,
+    false
+   ],
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorbars-changed": {
+  "effect": "net.sf.openfx.colorbars",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.colorbars-start": {
+  "effect": "net.sf.openfx.colorbars",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.colorcorrectplugin-changed": {
+  "effect": "net.sf.openfx.colorcorrectplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.colorcorrectplugin-second": {
+  "effect": "net.sf.openfx.colorcorrectplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorcorrectplugin-start": {
+  "effect": "net.sf.openfx.colorcorrectplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorlookupplugin-changed": {
+  "effect": "net.sf.openfx.colorlookupplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorlookupplugin-second": {
+  "effect": "net.sf.openfx.colorlookupplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorlookupplugin-start": {
+  "effect": "net.sf.openfx.colorlookupplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colormatrixplugin-changed": {
+  "effect": "net.sf.openfx.colormatrixplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.colormatrixplugin-second": {
+  "effect": "net.sf.openfx.colormatrixplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colormatrixplugin-start": {
+  "effect": "net.sf.openfx.colormatrixplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorsuppress-changed": {
+  "effect": "net.sf.openfx.colorsuppress",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.colorsuppress-second": {
+  "effect": "net.sf.openfx.colorsuppress",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorsuppress-start": {
+  "effect": "net.sf.openfx.colorsuppress",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.colorwheel-changed": {
+  "effect": "net.sf.openfx.colorwheel",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.colorwheel-start": {
+  "effect": "net.sf.openfx.colorwheel",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.constantplugin-changed": {
+  "effect": "net.sf.openfx.constantplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.constantplugin-start": {
+  "effect": "net.sf.openfx.constantplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.contactsheetofx-changed": {
+  "effect": "net.sf.openfx.contactsheetofx",
+  "pass": "changed",
+  "helper_error": "the plug-in's render failed (OFX status 1)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.contactsheetofx-second": {
+  "effect": "net.sf.openfx.contactsheetofx",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.contactsheetofx-start": {
+  "effect": "net.sf.openfx.contactsheetofx",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "the plug-in's render failed (OFX status 1)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.copyplugin-changed": {
+  "effect": "net.sf.openfx.copyplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.copyplugin-second": {
+  "effect": "net.sf.openfx.copyplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.copyplugin-start": {
+  "effect": "net.sf.openfx.copyplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "from0",
+   "to0",
+   "from1",
+   "to1",
+   "from2",
+   "to2",
+   "from3",
+   "to3"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.copyrectangleplugin-changed": {
+  "effect": "net.sf.openfx.copyrectangleplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.copyrectangleplugin-second": {
+  "effect": "net.sf.openfx.copyrectangleplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.copyrectangleplugin-start": {
+  "effect": "net.sf.openfx.copyrectangleplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.cornerpinmaskedplugin-changed": {
+  "effect": "net.sf.openfx.cornerpinmaskedplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cornerpinmaskedplugin-second": {
+  "effect": "net.sf.openfx.cornerpinmaskedplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cornerpinmaskedplugin-start": {
+  "effect": "net.sf.openfx.cornerpinmaskedplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "transform_row1_x",
+   "transform_row1_y",
+   "transform_row1_z",
+   "transform_row2_x",
+   "transform_row2_y",
+   "transform_row2_z",
+   "transform_row3_x",
+   "transform_row3_y",
+   "transform_row3_z"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cornerpinplugin-changed": {
+  "effect": "net.sf.openfx.cornerpinplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cornerpinplugin-start": {
+  "effect": "net.sf.openfx.cornerpinplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "transform_row1_x",
+   "transform_row1_y",
+   "transform_row1_z",
+   "transform_row2_x",
+   "transform_row2_y",
+   "transform_row2_z",
+   "transform_row3_x",
+   "transform_row3_y",
+   "transform_row3_z"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.cropplugin-changed": {
+  "effect": "net.sf.openfx.cropplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.cropplugin-start": {
+  "effect": "net.sf.openfx.cropplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.crosstalk-changed": {
+  "effect": "net.sf.openfx.crosstalk",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.crosstalk-second": {
+  "effect": "net.sf.openfx.crosstalk",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.crosstalk-start": {
+  "effect": "net.sf.openfx.crosstalk",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.deinterlace-changed": {
+  "effect": "net.sf.openfx.deinterlace",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.deinterlace-start": {
+  "effect": "net.sf.openfx.deinterlace",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.denoisesharpen-changed": {
+  "effect": "net.sf.openfx.denoisesharpen",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.denoisesharpen-second": {
+  "effect": "net.sf.openfx.denoisesharpen",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.denoisesharpen-start": {
+  "effect": "net.sf.openfx.denoisesharpen",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.despill-changed": {
+  "effect": "net.sf.openfx.despill",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.despill-second": {
+  "effect": "net.sf.openfx.despill",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.despill-start": {
+  "effect": "net.sf.openfx.despill",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.differenceplugin-changed": {
+  "effect": "net.sf.openfx.differenceplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.differenceplugin-second": {
+  "effect": "net.sf.openfx.differenceplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.differenceplugin-start": {
+  "effect": "net.sf.openfx.differenceplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.dirblur-changed": {
+  "effect": "net.sf.openfx.dirblur",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dirblur-second": {
+  "effect": "net.sf.openfx.dirblur",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dirblur-start": {
+  "effect": "net.sf.openfx.dirblur",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "center",
+    [
+     320.0,
+     240.0
+    ],
+    [
+     53.33333333333333,
+     40.0
+    ]
+   ],
+   [
+    "target",
+    [
+     480.0,
+     240.0
+    ],
+    [
+     80.0,
+     40.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dirblurbare-changed": {
+  "effect": "net.sf.openfx.dirblurbare",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dirblurbare-second": {
+  "effect": "net.sf.openfx.dirblurbare",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dirblurbare-start": {
+  "effect": "net.sf.openfx.dirblurbare",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "center",
+    [
+     320.0,
+     240.0
+    ],
+    [
+     53.33333333333333,
+     40.0
+    ]
+   ],
+   [
+    "target",
+    [
+     480.0,
+     240.0
+    ],
+    [
+     80.0,
+     40.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.discblades-changed": {
+  "effect": "net.sf.openfx.discblades",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.discblades-start": {
+  "effect": "net.sf.openfx.discblades",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dissolveplugin-changed": {
+  "effect": "net.sf.openfx.dissolveplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dissolveplugin-second": {
+  "effect": "net.sf.openfx.dissolveplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.dissolveplugin-start": {
+  "effect": "net.sf.openfx.dissolveplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.dither-changed": {
+  "effect": "net.sf.openfx.dither",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dither-second": {
+  "effect": "net.sf.openfx.dither",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.dither-start": {
+  "effect": "net.sf.openfx.dither",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.exposureplugin-changed": {
+  "effect": "net.sf.openfx.exposureplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.exposureplugin-second": {
+  "effect": "net.sf.openfx.exposureplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.exposureplugin-start": {
+  "effect": "net.sf.openfx.exposureplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.fill-changed": {
+  "effect": "net.sf.openfx.fill",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.fill-second": {
+  "effect": "net.sf.openfx.fill",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.fill-start": {
+  "effect": "net.sf.openfx.fill",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.flare-changed": {
+  "effect": "net.sf.openfx.flare",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.flare-start": {
+  "effect": "net.sf.openfx.flare",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "position",
+    [
+     100.0,
+     300.0
+    ],
+    [
+     16.666666666666668,
+     50.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.frameblend-changed": {
+  "effect": "net.sf.openfx.frameblend",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.frameblend-second": {
+  "effect": "net.sf.openfx.frameblend",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.frameblend-start": {
+  "effect": "net.sf.openfx.frameblend",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.framehold-changed": {
+  "effect": "net.sf.openfx.framehold",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.framehold-start": {
+  "effect": "net.sf.openfx.framehold",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.framerange-changed": {
+  "effect": "net.sf.openfx.framerange",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.framerange-start": {
+  "effect": "net.sf.openfx.framerange",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.gammaplugin-changed": {
+  "effect": "net.sf.openfx.gammaplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.gammaplugin-second": {
+  "effect": "net.sf.openfx.gammaplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.gammaplugin-start": {
+  "effect": "net.sf.openfx.gammaplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.glint-changed": {
+  "effect": "net.sf.openfx.glint",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.glint-second": {
+  "effect": "net.sf.openfx.glint",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.glint-start": {
+  "effect": "net.sf.openfx.glint",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.godrays-changed": {
+  "effect": "net.sf.openfx.godrays",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.godrays-second": {
+  "effect": "net.sf.openfx.godrays",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.godrays-start": {
+  "effect": "net.sf.openfx.godrays",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.gradeplugin-changed": {
+  "effect": "net.sf.openfx.gradeplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.gradeplugin-second": {
+  "effect": "net.sf.openfx.gradeplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.gradeplugin-start": {
+  "effect": "net.sf.openfx.gradeplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.grainplugin-changed": {
+  "effect": "net.sf.openfx.grainplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.grainplugin-start": {
+  "effect": "net.sf.openfx.grainplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.histogram-changed": {
+  "effect": "net.sf.openfx.histogram",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.histogram-second": {
+  "effect": "net.sf.openfx.histogram",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.histogram-start": {
+  "effect": "net.sf.openfx.histogram",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.hsitorgb-changed": {
+  "effect": "net.sf.openfx.hsitorgb",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsitorgb-second": {
+  "effect": "net.sf.openfx.hsitorgb",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsitorgb-start": {
+  "effect": "net.sf.openfx.hsitorgb",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsltorgb-changed": {
+  "effect": "net.sf.openfx.hsltorgb",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsltorgb-second": {
+  "effect": "net.sf.openfx.hsltorgb",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsltorgb-start": {
+  "effect": "net.sf.openfx.hsltorgb",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsvtoolplugin-changed": {
+  "effect": "net.sf.openfx.hsvtoolplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsvtoolplugin-second": {
+  "effect": "net.sf.openfx.hsvtoolplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsvtoolplugin-start": {
+  "effect": "net.sf.openfx.hsvtoolplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.hsvtorgb-changed": {
+  "effect": "net.sf.openfx.hsvtorgb",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsvtorgb-second": {
+  "effect": "net.sf.openfx.hsvtorgb",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hsvtorgb-start": {
+  "effect": "net.sf.openfx.hsvtorgb",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.huecorrect-changed": {
+  "effect": "net.sf.openfx.huecorrect",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.huecorrect-second": {
+  "effect": "net.sf.openfx.huecorrect",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.huecorrect-start": {
+  "effect": "net.sf.openfx.huecorrect",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.huekeyer-changed": {
+  "effect": "net.sf.openfx.huekeyer",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.huekeyer-start": {
+  "effect": "net.sf.openfx.huekeyer",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hueshift-changed": {
+  "effect": "net.sf.openfx.hueshift",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.hueshift-second": {
+  "effect": "net.sf.openfx.hueshift",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.hueshift-start": {
+  "effect": "net.sf.openfx.hueshift",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.idistort-changed": {
+  "effect": "net.sf.openfx.idistort",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.idistort-second": {
+  "effect": "net.sf.openfx.idistort",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.idistort-start": {
+  "effect": "net.sf.openfx.idistort",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "useRoD",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.imagestatistics-changed": {
+  "effect": "net.sf.openfx.imagestatistics",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.imagestatistics-start": {
+  "effect": "net.sf.openfx.imagestatistics",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.invert-changed": {
+  "effect": "net.sf.openfx.invert",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.invert-second": {
+  "effect": "net.sf.openfx.invert",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.invert-start": {
+  "effect": "net.sf.openfx.invert",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.joinviewsplugin-changed": {
+  "effect": "net.sf.openfx.joinviewsplugin",
+  "pass": "changed",
+  "helper_error": "the plug-in's render failed (OFX status 1)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.joinviewsplugin-second": {
+  "effect": "net.sf.openfx.joinviewsplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.joinviewsplugin-start": {
+  "effect": "net.sf.openfx.joinviewsplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "the plug-in's render failed (OFX status 1)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.keyerplugin-changed": {
+  "effect": "net.sf.openfx.keyerplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.keyerplugin-second": {
+  "effect": "net.sf.openfx.keyerplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.keyerplugin-start": {
+  "effect": "net.sf.openfx.keyerplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.keymix-changed": {
+  "effect": "net.sf.openfx.keymix",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.keymix-second": {
+  "effect": "net.sf.openfx.keymix",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.keymix-start": {
+  "effect": "net.sf.openfx.keymix",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.labtorgb709-changed": {
+  "effect": "net.sf.openfx.labtorgb709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.labtorgb709-second": {
+  "effect": "net.sf.openfx.labtorgb709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.labtorgb709-start": {
+  "effect": "net.sf.openfx.labtorgb709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.labtoxyz-changed": {
+  "effect": "net.sf.openfx.labtoxyz",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.labtoxyz-second": {
+  "effect": "net.sf.openfx.labtoxyz",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.labtoxyz-start": {
+  "effect": "net.sf.openfx.labtoxyz",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.layercontactsheetofx-changed": {
+  "effect": "net.sf.openfx.layercontactsheetofx",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.layercontactsheetofx-start": {
+  "effect": "net.sf.openfx.layercontactsheetofx",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.layerrename-changed": {
+  "effect": "net.sf.openfx.layerrename",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.layerrename-start": {
+  "effect": "net.sf.openfx.layerrename",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.lensdistortion-changed": {
+  "effect": "net.sf.openfx.lensdistortion",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.lensdistortion-second": {
+  "effect": "net.sf.openfx.lensdistortion",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.lensdistortion-start": {
+  "effect": "net.sf.openfx.lensdistortion",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "useRoD",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.log2lin-changed": {
+  "effect": "net.sf.openfx.log2lin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.log2lin-second": {
+  "effect": "net.sf.openfx.log2lin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.log2lin-start": {
+  "effect": "net.sf.openfx.log2lin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.matchgrade-changed": {
+  "effect": "net.sf.openfx.matchgrade",
+  "pass": "changed",
+  "helper_error": "create instance failed (status 5)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.matchgrade-second": {
+  "effect": "net.sf.openfx.matchgrade",
+  "pass": "second",
+  "helper_error": "create instance failed (status 5)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.matchgrade-start": {
+  "effect": "net.sf.openfx.matchgrade",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "helper_error": "create instance failed (status 5)",
+  "result": "helper fails"
+ },
+ "net.sf.openfx.mattemonitorplugin-changed": {
+  "effect": "net.sf.openfx.mattemonitorplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mattemonitorplugin-start": {
+  "effect": "net.sf.openfx.mattemonitorplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergedifference-changed": {
+  "effect": "net.sf.openfx.mergedifference",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergedifference-second": {
+  "effect": "net.sf.openfx.mergedifference",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergedifference-start": {
+  "effect": "net.sf.openfx.mergedifference",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergein-changed": {
+  "effect": "net.sf.openfx.mergein",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergein-second": {
+  "effect": "net.sf.openfx.mergein",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergein-start": {
+  "effect": "net.sf.openfx.mergein",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergematte-changed": {
+  "effect": "net.sf.openfx.mergematte",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergematte-second": {
+  "effect": "net.sf.openfx.mergematte",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergematte-start": {
+  "effect": "net.sf.openfx.mergematte",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergemax-changed": {
+  "effect": "net.sf.openfx.mergemax",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergemax-second": {
+  "effect": "net.sf.openfx.mergemax",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergemax-start": {
+  "effect": "net.sf.openfx.mergemax",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergemin-changed": {
+  "effect": "net.sf.openfx.mergemin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergemin-second": {
+  "effect": "net.sf.openfx.mergemin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergemin-start": {
+  "effect": "net.sf.openfx.mergemin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergemultiply-changed": {
+  "effect": "net.sf.openfx.mergemultiply",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergemultiply-second": {
+  "effect": "net.sf.openfx.mergemultiply",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergemultiply-start": {
+  "effect": "net.sf.openfx.mergemultiply",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeout-changed": {
+  "effect": "net.sf.openfx.mergeout",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeout-second": {
+  "effect": "net.sf.openfx.mergeout",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeout-start": {
+  "effect": "net.sf.openfx.mergeout",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeplugin-changed": {
+  "effect": "net.sf.openfx.mergeplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergeplugin-second": {
+  "effect": "net.sf.openfx.mergeplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeplugin-start": {
+  "effect": "net.sf.openfx.mergeplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergeplus-changed": {
+  "effect": "net.sf.openfx.mergeplus",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergeplus-second": {
+  "effect": "net.sf.openfx.mergeplus",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeplus-start": {
+  "effect": "net.sf.openfx.mergeplus",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergeroto-changed": {
+  "effect": "net.sf.openfx.mergeroto",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergeroto-second": {
+  "effect": "net.sf.openfx.mergeroto",
+  "pass": "second",
+  "result": "different",
+  "wrong": 68.64583333333333,
+  "most": 0.8099999651312828,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergeroto-start": {
+  "effect": "net.sf.openfx.mergeroto",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergescreen-changed": {
+  "effect": "net.sf.openfx.mergescreen",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mergescreen-second": {
+  "effect": "net.sf.openfx.mergescreen",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mergescreen-start": {
+  "effect": "net.sf.openfx.mergescreen",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mincolor-changed": {
+  "effect": "net.sf.openfx.mincolor",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.mincolor-second": {
+  "effect": "net.sf.openfx.mincolor",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mincolor-start": {
+  "effect": "net.sf.openfx.mincolor",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mirror-changed": {
+  "effect": "net.sf.openfx.mirror",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mirror-start": {
+  "effect": "net.sf.openfx.mirror",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mixviewsplugin-changed": {
+  "effect": "net.sf.openfx.mixviewsplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.mixviewsplugin-start": {
+  "effect": "net.sf.openfx.mixviewsplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.multiplyplugin-changed": {
+  "effect": "net.sf.openfx.multiplyplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.multiplyplugin-second": {
+  "effect": "net.sf.openfx.multiplyplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.multiplyplugin-start": {
+  "effect": "net.sf.openfx.multiplyplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.noise-changed": {
+  "effect": "net.sf.openfx.noise",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.noise-start": {
+  "effect": "net.sf.openfx.noise",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.noiseplugin-changed": {
+  "effect": "net.sf.openfx.noiseplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.noiseplugin-second": {
+  "effect": "net.sf.openfx.noiseplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.noiseplugin-start": {
+  "effect": "net.sf.openfx.noiseplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "p1",
+    [
+     100.0,
+     400.0
+    ],
+    [
+     16.666666666666668,
+     66.66666666666666
+    ]
+   ],
+   [
+    "p0",
+    [
+     100.0,
+     100.0
+    ],
+    [
+     16.666666666666668,
+     16.66666666666666
+    ]
+   ],
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.noopplugin-changed": {
+  "effect": "net.sf.openfx.noopplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.noopplugin-start": {
+  "effect": "net.sf.openfx.noopplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.notimeblurplugin-changed": {
+  "effect": "net.sf.openfx.notimeblurplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.notimeblurplugin-start": {
+  "effect": "net.sf.openfx.notimeblurplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.oneviewplugin-changed": {
+  "effect": "net.sf.openfx.oneviewplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.oneviewplugin-start": {
+  "effect": "net.sf.openfx.oneviewplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.pik-changed": {
+  "effect": "net.sf.openfx.pik",
+  "pass": "changed",
+  "natron_error": "no picture",
+  "helper_error": "the plug-in's render failed (OFX status 1): Clean plate (C input) is required but not available or not connected",
+  "result": "both fail"
+ },
+ "net.sf.openfx.pik-second": {
+  "effect": "net.sf.openfx.pik",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.pik-start": {
+  "effect": "net.sf.openfx.pik",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "natron_error": "no picture",
+  "helper_error": "the plug-in's render failed (OFX status 1): Clean plate (C input) is required but not available or not connected",
+  "result": "both fail"
+ },
+ "net.sf.openfx.ploglin-changed": {
+  "effect": "net.sf.openfx.ploglin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ploglin-second": {
+  "effect": "net.sf.openfx.ploglin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ploglin-start": {
+  "effect": "net.sf.openfx.ploglin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.position-changed": {
+  "effect": "net.sf.openfx.position",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.position-start": {
+  "effect": "net.sf.openfx.position",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.premult-changed": {
+  "effect": "net.sf.openfx.premult",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.premult-start": {
+  "effect": "net.sf.openfx.premult",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.quantize-changed": {
+  "effect": "net.sf.openfx.quantize",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.quantize-second": {
+  "effect": "net.sf.openfx.quantize",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.quantize-start": {
+  "effect": "net.sf.openfx.quantize",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.radial-changed": {
+  "effect": "net.sf.openfx.radial",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.radial-second": {
+  "effect": "net.sf.openfx.radial",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.radial-start": {
+  "effect": "net.sf.openfx.radial",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ramp-changed": {
+  "effect": "net.sf.openfx.ramp",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ramp-second": {
+  "effect": "net.sf.openfx.ramp",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ramp-start": {
+  "effect": "net.sf.openfx.ramp",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "point0",
+    [
+     100.0,
+     100.0
+    ],
+    [
+     16.666666666666668,
+     16.66666666666666
+    ]
+   ],
+   [
+    "point1",
+    [
+     100.0,
+     200.0
+    ],
+    [
+     16.666666666666668,
+     33.33333333333332
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.reconvergeplugin-changed": {
+  "effect": "net.sf.openfx.reconvergeplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.reconvergeplugin-start": {
+  "effect": "net.sf.openfx.reconvergeplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.rectangle-changed": {
+  "effect": "net.sf.openfx.rectangle",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rectangle-second": {
+  "effect": "net.sf.openfx.rectangle",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rectangle-start": {
+  "effect": "net.sf.openfx.rectangle",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.reformat-changed": {
+  "effect": "net.sf.openfx.reformat",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.reformat-start": {
+  "effect": "net.sf.openfx.reformat",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "useRoD",
+    false,
+    true
+   ],
+   [
+    "reformatScaleUniform",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.retime-changed": {
+  "effect": "net.sf.openfx.retime",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.retime-start": {
+  "effect": "net.sf.openfx.retime",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.rgb709tolab-changed": {
+  "effect": "net.sf.openfx.rgb709tolab",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgb709tolab-second": {
+  "effect": "net.sf.openfx.rgb709tolab",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgb709tolab-start": {
+  "effect": "net.sf.openfx.rgb709tolab",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgb709toxyz-changed": {
+  "effect": "net.sf.openfx.rgb709toxyz",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgb709toxyz-second": {
+  "effect": "net.sf.openfx.rgb709toxyz",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgb709toxyz-start": {
+  "effect": "net.sf.openfx.rgb709toxyz",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsi-changed": {
+  "effect": "net.sf.openfx.rgbtohsi",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsi-second": {
+  "effect": "net.sf.openfx.rgbtohsi",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsi-start": {
+  "effect": "net.sf.openfx.rgbtohsi",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsl-changed": {
+  "effect": "net.sf.openfx.rgbtohsl",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsl-second": {
+  "effect": "net.sf.openfx.rgbtohsl",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsl-start": {
+  "effect": "net.sf.openfx.rgbtohsl",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsv-changed": {
+  "effect": "net.sf.openfx.rgbtohsv",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsv-second": {
+  "effect": "net.sf.openfx.rgbtohsv",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtohsv-start": {
+  "effect": "net.sf.openfx.rgbtohsv",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoycbcr601-changed": {
+  "effect": "net.sf.openfx.rgbtoycbcr601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoycbcr601-second": {
+  "effect": "net.sf.openfx.rgbtoycbcr601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoycbcr601-start": {
+  "effect": "net.sf.openfx.rgbtoycbcr601",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoycbcr709-changed": {
+  "effect": "net.sf.openfx.rgbtoycbcr709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoycbcr709-second": {
+  "effect": "net.sf.openfx.rgbtoycbcr709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoycbcr709-start": {
+  "effect": "net.sf.openfx.rgbtoycbcr709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoydbdr-changed": {
+  "effect": "net.sf.openfx.rgbtoydbdr",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoydbdr-second": {
+  "effect": "net.sf.openfx.rgbtoydbdr",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoydbdr-start": {
+  "effect": "net.sf.openfx.rgbtoydbdr",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyiq-changed": {
+  "effect": "net.sf.openfx.rgbtoyiq",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyiq-second": {
+  "effect": "net.sf.openfx.rgbtoyiq",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyiq-start": {
+  "effect": "net.sf.openfx.rgbtoyiq",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoypbpr601-changed": {
+  "effect": "net.sf.openfx.rgbtoypbpr601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoypbpr601-second": {
+  "effect": "net.sf.openfx.rgbtoypbpr601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoypbpr601-start": {
+  "effect": "net.sf.openfx.rgbtoypbpr601",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoypbpr709-changed": {
+  "effect": "net.sf.openfx.rgbtoypbpr709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoypbpr709-second": {
+  "effect": "net.sf.openfx.rgbtoypbpr709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoypbpr709-start": {
+  "effect": "net.sf.openfx.rgbtoypbpr709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyuv601-changed": {
+  "effect": "net.sf.openfx.rgbtoyuv601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyuv601-second": {
+  "effect": "net.sf.openfx.rgbtoyuv601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyuv601-start": {
+  "effect": "net.sf.openfx.rgbtoyuv601",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyuv709-changed": {
+  "effect": "net.sf.openfx.rgbtoyuv709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyuv709-second": {
+  "effect": "net.sf.openfx.rgbtoyuv709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rgbtoyuv709-start": {
+  "effect": "net.sf.openfx.rgbtoyuv709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rolloffcontrast-changed": {
+  "effect": "net.sf.openfx.rolloffcontrast",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.rolloffcontrast-second": {
+  "effect": "net.sf.openfx.rolloffcontrast",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.rolloffcontrast-start": {
+  "effect": "net.sf.openfx.rolloffcontrast",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.rotoplugin-changed": {
+  "effect": "net.sf.openfx.rotoplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.rotoplugin-second": {
+  "effect": "net.sf.openfx.rotoplugin",
+  "pass": "second",
+  "result": "not comparable",
+  "natron_error": "Natron offers no second picture here"
+ },
+ "net.sf.openfx.rotoplugin-start": {
+  "effect": "net.sf.openfx.rotoplugin",
+  "pass": "start",
+  "not_in_natron": [
+   "clipType",
+   "replace"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.sampler-changed": {
+  "effect": "net.sf.openfx.sampler",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.sampler-start": {
+  "effect": "net.sf.openfx.sampler",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.saturationplugin-changed": {
+  "effect": "net.sf.openfx.saturationplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.saturationplugin-second": {
+  "effect": "net.sf.openfx.saturationplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.saturationplugin-start": {
+  "effect": "net.sf.openfx.saturationplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.screenkeyer-changed": {
+  "effect": "net.sf.openfx.screenkeyer",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.screenkeyer-second": {
+  "effect": "net.sf.openfx.screenkeyer",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.screenkeyer-start": {
+  "effect": "net.sf.openfx.screenkeyer",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.sectorstar-changed": {
+  "effect": "net.sf.openfx.sectorstar",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.sectorstar-start": {
+  "effect": "net.sf.openfx.sectorstar",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [
+   [
+    "frameRange_x",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.shuffleplugin-changed": {
+  "effect": "net.sf.openfx.shuffleplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.shuffleplugin-start": {
+  "effect": "net.sf.openfx.shuffleplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.sidebysideplugin-changed": {
+  "effect": "net.sf.openfx.sidebysideplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.sidebysideplugin-start": {
+  "effect": "net.sf.openfx.sidebysideplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.slitscan-changed": {
+  "effect": "net.sf.openfx.slitscan",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.slitscan-second": {
+  "effect": "net.sf.openfx.slitscan",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.slitscan-start": {
+  "effect": "net.sf.openfx.slitscan",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.softclip-changed": {
+  "effect": "net.sf.openfx.softclip",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.softclip-second": {
+  "effect": "net.sf.openfx.softclip",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.softclip-start": {
+  "effect": "net.sf.openfx.softclip",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.solid-changed": {
+  "effect": "net.sf.openfx.solid",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.solid-start": {
+  "effect": "net.sf.openfx.solid",
+  "pass": "start",
+  "not_in_natron": [
+   "NatronParamFormatChoice"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.sparkles-changed": {
+  "effect": "net.sf.openfx.sparkles",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.sparkles-start": {
+  "effect": "net.sf.openfx.sparkles",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "position",
+    [
+     700.0,
+     600.0
+    ],
+    [
+     116.66666666666666,
+     100.0
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.spritesheet-changed": {
+  "effect": "net.sf.openfx.spritesheet",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.spritesheet-start": {
+  "effect": "net.sf.openfx.spritesheet",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.stmap-changed": {
+  "effect": "net.sf.openfx.stmap",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.stmap-second": {
+  "effect": "net.sf.openfx.stmap",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.stmap-start": {
+  "effect": "net.sf.openfx.stmap",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "useRoD",
+    false,
+    true
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.switchplugin-changed": {
+  "effect": "net.sf.openfx.switchplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.switchplugin-second": {
+  "effect": "net.sf.openfx.switchplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.switchplugin-start": {
+  "effect": "net.sf.openfx.switchplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.threshold-changed": {
+  "effect": "net.sf.openfx.threshold",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.threshold-start": {
+  "effect": "net.sf.openfx.threshold",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.timeblur-changed": {
+  "effect": "net.sf.openfx.timeblur",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.timeblur-start": {
+  "effect": "net.sf.openfx.timeblur",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.timedissolveplugin-changed": {
+  "effect": "net.sf.openfx.timedissolveplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.timedissolveplugin-second": {
+  "effect": "net.sf.openfx.timedissolveplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.timedissolveplugin-start": {
+  "effect": "net.sf.openfx.timedissolveplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.timeoffset-changed": {
+  "effect": "net.sf.openfx.timeoffset",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.timeoffset-start": {
+  "effect": "net.sf.openfx.timeoffset",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.toe-changed": {
+  "effect": "net.sf.openfx.toe",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.toe-second": {
+  "effect": "net.sf.openfx.toe",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.toe-start": {
+  "effect": "net.sf.openfx.toe",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.trackerpm-changed": {
+  "effect": "net.sf.openfx.trackerpm",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.trackerpm-start": {
+  "effect": "net.sf.openfx.trackerpm",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "patternBoxBtmLeft",
+    [
+     -15.0,
+     -15.0
+    ],
+    [
+     -2.5,
+     -2.5
+    ]
+   ],
+   [
+    "patternBoxTopRight",
+    [
+     15.0,
+     15.0
+    ],
+    [
+     2.5,
+     2.5
+    ]
+   ],
+   [
+    "searchBoxBtmLeft",
+    [
+     -25.0,
+     -25.0
+    ],
+    [
+     -4.166666666666667,
+     -4.166666666666666
+    ]
+   ],
+   [
+    "searchBoxTopRight",
+    [
+     25.0,
+     25.0
+    ],
+    [
+     4.166666666666667,
+     4.166666666666666
+    ]
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.transformmaskedplugin-changed": {
+  "effect": "net.sf.openfx.transformmaskedplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.transformmaskedplugin-second": {
+  "effect": "net.sf.openfx.transformmaskedplugin",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.transformmaskedplugin-start": {
+  "effect": "net.sf.openfx.transformmaskedplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.transformplugin-changed": {
+  "effect": "net.sf.openfx.transformplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.transformplugin-start": {
+  "effect": "net.sf.openfx.transformplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.unpremult-changed": {
+  "effect": "net.sf.openfx.unpremult",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.unpremult-start": {
+  "effect": "net.sf.openfx.unpremult",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.vectorblur-changed": {
+  "effect": "net.sf.openfx.vectorblur",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.vectorblur-second": {
+  "effect": "net.sf.openfx.vectorblur",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.vectorblur-start": {
+  "effect": "net.sf.openfx.vectorblur",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.vectortocolorplugin-changed": {
+  "effect": "net.sf.openfx.vectortocolorplugin",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.vectortocolorplugin-start": {
+  "effect": "net.sf.openfx.vectortocolorplugin",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.whitebalance-changed": {
+  "effect": "net.sf.openfx.whitebalance",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.whitebalance-second": {
+  "effect": "net.sf.openfx.whitebalance",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.whitebalance-start": {
+  "effect": "net.sf.openfx.whitebalance",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": true
+ },
+ "net.sf.openfx.xyytoxyz-changed": {
+  "effect": "net.sf.openfx.xyytoxyz",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyytoxyz-second": {
+  "effect": "net.sf.openfx.xyytoxyz",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyytoxyz-start": {
+  "effect": "net.sf.openfx.xyytoxyz",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztolab-changed": {
+  "effect": "net.sf.openfx.xyztolab",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztolab-second": {
+  "effect": "net.sf.openfx.xyztolab",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztolab-start": {
+  "effect": "net.sf.openfx.xyztolab",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztorgb709-changed": {
+  "effect": "net.sf.openfx.xyztorgb709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztorgb709-second": {
+  "effect": "net.sf.openfx.xyztorgb709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztorgb709-start": {
+  "effect": "net.sf.openfx.xyztorgb709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztoxyy-changed": {
+  "effect": "net.sf.openfx.xyztoxyy",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztoxyy-second": {
+  "effect": "net.sf.openfx.xyztoxyy",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.xyztoxyy-start": {
+  "effect": "net.sf.openfx.xyztoxyy",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ycbcrtorgb601-changed": {
+  "effect": "net.sf.openfx.ycbcrtorgb601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ycbcrtorgb601-second": {
+  "effect": "net.sf.openfx.ycbcrtorgb601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ycbcrtorgb601-start": {
+  "effect": "net.sf.openfx.ycbcrtorgb601",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ycbcrtorgb709-changed": {
+  "effect": "net.sf.openfx.ycbcrtorgb709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ycbcrtorgb709-second": {
+  "effect": "net.sf.openfx.ycbcrtorgb709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ycbcrtorgb709-start": {
+  "effect": "net.sf.openfx.ycbcrtorgb709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ydbdrtorgb-changed": {
+  "effect": "net.sf.openfx.ydbdrtorgb",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ydbdrtorgb-second": {
+  "effect": "net.sf.openfx.ydbdrtorgb",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ydbdrtorgb-start": {
+  "effect": "net.sf.openfx.ydbdrtorgb",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yiqtorgb-changed": {
+  "effect": "net.sf.openfx.yiqtorgb",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yiqtorgb-second": {
+  "effect": "net.sf.openfx.yiqtorgb",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yiqtorgb-start": {
+  "effect": "net.sf.openfx.yiqtorgb",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ypbprtorgb601-changed": {
+  "effect": "net.sf.openfx.ypbprtorgb601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ypbprtorgb601-second": {
+  "effect": "net.sf.openfx.ypbprtorgb601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ypbprtorgb601-start": {
+  "effect": "net.sf.openfx.ypbprtorgb601",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ypbprtorgb709-changed": {
+  "effect": "net.sf.openfx.ypbprtorgb709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ypbprtorgb709-second": {
+  "effect": "net.sf.openfx.ypbprtorgb709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.ypbprtorgb709-start": {
+  "effect": "net.sf.openfx.ypbprtorgb709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yuvtorgb601-changed": {
+  "effect": "net.sf.openfx.yuvtorgb601",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yuvtorgb601-second": {
+  "effect": "net.sf.openfx.yuvtorgb601",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yuvtorgb601-start": {
+  "effect": "net.sf.openfx.yuvtorgb601",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yuvtorgb709-changed": {
+  "effect": "net.sf.openfx.yuvtorgb709",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yuvtorgb709-second": {
+  "effect": "net.sf.openfx.yuvtorgb709",
+  "pass": "second",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "net.sf.openfx.yuvtorgb709-start": {
+  "effect": "net.sf.openfx.yuvtorgb709",
+  "pass": "start",
+  "not_in_natron": [],
+  "starts_differently": [
+   [
+    "premult",
+    true,
+    false
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "wtf.vala_ntscrs-changed": {
+  "effect": "wtf.vala_ntscrs",
+  "pass": "changed",
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ },
+ "wtf.vala_ntscrs-start": {
+  "effect": "wtf.vala_ntscrs",
+  "pass": "start",
+  "not_in_natron": [
+   "36",
+   "30",
+   "46",
+   "38",
+   "0",
+   "1",
+   "52",
+   "4",
+   "53",
+   "54",
+   "6",
+   "34",
+   "33",
+   "45",
+   "11",
+   "12",
+   "13",
+   "14",
+   "49",
+   "50",
+   "51",
+   "15",
+   "16",
+   "17",
+   "18",
+   "35",
+   "31",
+   "19",
+   "20",
+   "21",
+   "22",
+   "55",
+   "57",
+   "56",
+   "58",
+   "42",
+   "5",
+   "43",
+   "44",
+   "37",
+   "7",
+   "8",
+   "9",
+   "23",
+   "24",
+   "26",
+   "47",
+   "27",
+   "48",
+   "39",
+   "28",
+   "29",
+   "40",
+   "41",
+   "25",
+   "10",
+   "61",
+   "32",
+   "59",
+   "60"
+  ],
+  "starts_differently": [],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false
+ }
+}
