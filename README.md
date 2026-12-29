@@ -10,7 +10,7 @@ Two tests for programs that run OpenFX plugins ("hosts"):
 They were made for an experimental OpenFX helper for [FilmCraft](https://github.com/storytold/filmcraft), on
 [this branch](https://github.com/nangtani/filmcraft/tree/openfx-helper). "Our helper" below means that one.
 [ofx-bridge](https://github.com/aombk/ofx-bridge) is aombk's OpenFX host. This is not part of FilmCraft, Natron, Resolve or
-ofx-bridge. Written and tested with Claude.
+ofx-bridge.
 
 ## The ten rules
 
