@@ -106,8 +106,8 @@ and NTSC-rs.
 
 | | Our helper `8c23d26be` | ofx-bridge `05a7b37` |
 |---|---|---|
-| Same as Natron | 393 of 404 | 352 of 408 |
-| Different | 1 | 38 |
+| Same as Natron | 393 of 404 | 356 of 408 |
+| Different | 1 | 34 |
 | The helper fails | 7 | 13 |
 | Can't be compared, or fails in Natron | 3 | 5 |
 

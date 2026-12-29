@@ -126,9 +126,9 @@
  "ofx.net.sf.openfx.Card3D-changed": {
   "effect": "ofx.net.sf.openfx.Card3D",
   "pass": "changed",
-  "result": "different",
-  "wrong": 93.74479166666667,
-  "most": 0.9285168498754501,
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
   "unchanged": false
  },
  "ofx.net.sf.openfx.Card3D-start": {
@@ -137,59 +137,10 @@
   "not_in_natron": [
    "axisImportFileReload",
    "axisExportChanRewrite",
-   "axisTranslate_X",
-   "axisTranslate_Y",
-   "axisTranslate_Z",
-   "axisRotate_X",
-   "axisRotate_Y",
-   "axisRotate_Z",
-   "axisScaling_X",
-   "axisScaling_Y",
-   "axisScaling_Z",
-   "axisSkew_X",
-   "axisSkew_Y",
-   "axisSkew_Z",
-   "axisPivot_X",
-   "axisPivot_Y",
-   "axisPivot_Z",
    "camImportFileReload",
    "camExportChanRewrite",
-   "camTranslate_X",
-   "camTranslate_Y",
-   "camTranslate_Z",
-   "camRotate_X",
-   "camRotate_Y",
-   "camRotate_Z",
-   "camScaling_X",
-   "camScaling_Y",
-   "camScaling_Z",
-   "camSkew_X",
-   "camSkew_Y",
-   "camSkew_Z",
-   "camPivot_X",
-   "camPivot_Y",
-   "camPivot_Z",
-   "camwin_translate_X",
-   "camwin_translate_Y",
-   "camwin_scale_X",
-   "camwin_scale_Y",
    "cardImportFileReload",
    "cardExportChanRewrite",
-   "cardTranslate_X",
-   "cardTranslate_Y",
-   "cardTranslate_Z",
-   "cardRotate_X",
-   "cardRotate_Y",
-   "cardRotate_Z",
-   "cardScaling_X",
-   "cardScaling_Y",
-   "cardScaling_Z",
-   "cardSkew_X",
-   "cardSkew_Y",
-   "cardSkew_Z",
-   "cardPivot_X",
-   "cardPivot_Y",
-   "cardPivot_Z",
    "recenter",
    "NatronParamFormatChoice",
    "ofx_secret_state"
@@ -214,11 +165,19 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ],
    [
     "boxSize",
     [
@@ -343,12 +302,21 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "outputComponents",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
   "result": "different",
   "wrong": 100.0,
   "most": 1.0,
@@ -374,8 +342,6 @@
   "effect": "ofx.net.sf.openfx.ColorCorrectPlugin",
   "pass": "start",
   "not_in_natron": [
-   "range_X",
-   "range_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -410,8 +376,6 @@
   "effect": "ofx.net.sf.openfx.ColorLookupPlugin",
   "pass": "start",
   "not_in_natron": [
-   "range_X",
-   "range_Y",
    "updateHistogram",
    "setMaster",
    "setRGB",
@@ -501,11 +465,20 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
@@ -525,8 +498,6 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [],
@@ -539,7 +510,7 @@
   "effect": "ofx.net.sf.openfx.ContactSheetOFX",
   "pass": "changed",
   "result": "different",
-  "wrong": 88.1875,
+  "wrong": 86.57118055555556,
   "most": 1.0,
   "unchanged": false
  },
@@ -554,14 +525,7 @@
  "ofx.net.sf.openfx.ContactSheetOFX-start": {
   "effect": "ofx.net.sf.openfx.ContactSheetOFX",
   "pass": "start",
-  "not_in_natron": [
-   "resolution_X",
-   "resolution_Y",
-   "rowsColumns_X",
-   "rowsColumns_Y",
-   "frameRange_X",
-   "frameRange_Y"
-  ],
+  "not_in_natron": [],
   "starts_differently": [],
   "result": "different",
   "wrong": 100.0,
@@ -749,8 +713,6 @@
   "effect": "ofx.net.sf.openfx.Crosstalk",
   "pass": "start",
   "not_in_natron": [
-   "range_X",
-   "range_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -984,11 +946,20 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
@@ -1124,9 +1095,6 @@
   "effect": "ofx.net.sf.openfx.Flare",
   "pass": "start",
   "not_in_natron": [
-   "radius_X",
-   "radius_Y",
-   "radius_Z",
    "presetMultiPenta",
    "presetLgRainbow",
    "presetBright",
@@ -1172,8 +1140,6 @@
   "effect": "ofx.net.sf.openfx.FrameBlend",
   "pass": "start",
   "not_in_natron": [
-   "frameRange_X",
-   "frameRange_Y",
    "inputRange"
   ],
   "starts_differently": [],
@@ -1206,24 +1172,33 @@
  "ofx.net.sf.openfx.FrameRange-changed": {
   "effect": "ofx.net.sf.openfx.FrameRange",
   "pass": "changed",
-  "result": "different",
-  "wrong": 100.0,
-  "most": 1.0,
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
   "unchanged": true
  },
  "ofx.net.sf.openfx.FrameRange-start": {
   "effect": "ofx.net.sf.openfx.FrameRange",
   "pass": "start",
   "not_in_natron": [
-   "frameRange_X",
-   "frameRange_Y",
    "reset",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
-  "result": "different",
-  "wrong": 100.0,
-  "most": 1.0,
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
   "unchanged": true
  },
  "ofx.net.sf.openfx.GammaPlugin-changed": {
@@ -1306,8 +1281,6 @@
   "effect": "ofx.net.sf.openfx.GodRays",
   "pass": "start",
   "not_in_natron": [
-   "scale_X",
-   "scale_Y",
    "resetCenter",
    "ofx_secret_state"
   ],
@@ -1364,12 +1337,6 @@
   "effect": "ofx.net.sf.openfx.GrainPlugin",
   "pass": "start",
   "not_in_natron": [
-   "redSize_X",
-   "redSize_Y",
-   "greenSize_X",
-   "greenSize_Y",
-   "blueSize_X",
-   "blueSize_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [],
@@ -1484,7 +1451,7 @@
   "effect": "ofx.net.sf.openfx.HSVToolPlugin",
   "pass": "changed",
   "result": "different",
-  "wrong": 99.65625,
+  "wrong": 99.99305555555556,
   "most": 1.0,
   "unchanged": false
  },
@@ -1501,12 +1468,6 @@
   "pass": "start",
   "not_in_natron": [
    "setSrcFromRectangle",
-   "hueRange_X",
-   "hueRange_Y",
-   "saturationRange_X",
-   "saturationRange_Y",
-   "brightnessRange_X",
-   "brightnessRange_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -1527,7 +1488,7 @@
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
-  "unchanged": true
+  "unchanged": false
  },
  "ofx.net.sf.openfx.Histogram-second": {
   "effect": "ofx.net.sf.openfx.Histogram",
@@ -1541,11 +1502,6 @@
   "effect": "ofx.net.sf.openfx.Histogram",
   "pass": "start",
   "not_in_natron": [
-   "inputRange_X",
-   "inputRange_Y",
-   "inputRange_Z",
-   "outputRange_X",
-   "outputRange_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -1652,7 +1608,7 @@
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
-  "unchanged": true
+  "unchanged": false
  },
  "ofx.net.sf.openfx.IDistort-second": {
   "effect": "ofx.net.sf.openfx.IDistort",
@@ -1666,10 +1622,6 @@
   "effect": "ofx.net.sf.openfx.IDistort",
   "pass": "start",
   "not_in_natron": [
-   "uvOffset_X",
-   "uvOffset_Y",
-   "uvScale_X",
-   "uvScale_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -1696,8 +1648,6 @@
   "effect": "ofx.net.sf.openfx.ImageStatistics",
   "pass": "start",
   "not_in_natron": [
-   "frameRange_X",
-   "frameRange_Y",
    "inputRange",
    "analyzeFrame",
    "analyzeSequence",
@@ -1875,12 +1825,7 @@
  "ofx.net.sf.openfx.LayerContactSheetOFX-start": {
   "effect": "ofx.net.sf.openfx.LayerContactSheetOFX",
   "pass": "start",
-  "not_in_natron": [
-   "resolution_X",
-   "resolution_Y",
-   "rowsColumns_X",
-   "rowsColumns_Y"
-  ],
+  "not_in_natron": [],
   "starts_differently": [],
   "result": "different",
   "wrong": 100.0,
@@ -1909,7 +1854,7 @@
   "effect": "ofx.net.sf.openfx.LensDistortion",
   "pass": "changed",
   "result": "different",
-  "wrong": 66.82291666666667,
+  "wrong": 73.55729166666667,
   "most": 1.0,
   "unchanged": false
  },
@@ -1925,13 +1870,7 @@
   "effect": "ofx.net.sf.openfx.LensDistortion",
   "pass": "start",
   "not_in_natron": [
-   "center_X",
-   "center_Y",
-   "asymmetricDistortion_X",
-   "asymmetricDistortion_Y",
    "pfReload",
-   "pfP_X",
-   "pfP_Y",
    "recenter",
    "NatronParamFormatChoice",
    "ofx_secret_state"
@@ -2004,8 +1943,6 @@
   "pass": "start",
   "not_in_natron": [
    "alignTargetToSource",
-   "alignScale_X",
-   "alignScale_Y",
    "addSourceRefFrame",
    "deleteSourceRefFrame",
    "addTargetRefFrame",
@@ -2475,8 +2412,6 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "outputComponents",
    "ofx_secret_state"
   ],
@@ -2508,16 +2443,7 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "noiseSize_X",
-   "noiseSize_Y",
-   "period_X",
-   "period_Y",
-   "period_Z",
-   "transformScale_X",
-   "transformScale_Y",
    "transformResetCenter",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -2542,6 +2468,16 @@
      16.666666666666668,
      16.66666666666666
     ]
+   ],
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
    ]
   ],
   "result": "same",
@@ -2559,10 +2495,11 @@
  "ofx.net.sf.openfx.PIK-second": {
   "effect": "ofx.net.sf.openfx.PIK",
   "pass": "second",
-  "result": "different",
-  "wrong": 99.99826388888889,
-  "most": 1.0,
-  "unchanged": false
+  "result": "same",
+  "wrong": 0.0,
+  "most": 0.0,
+  "unchanged": false,
+  "natron_varies": true
  },
  "ofx.net.sf.openfx.PIK-start": {
   "effect": "ofx.net.sf.openfx.PIK",
@@ -3144,11 +3081,20 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
@@ -3227,11 +3173,20 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
@@ -3250,10 +3205,6 @@
   "pass": "start",
   "not_in_natron": [
    "NatronParamFormatChoice",
-   "boxSize_X",
-   "boxSize_Y",
-   "reformatScale_X",
-   "reformatScale_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -3380,10 +3331,6 @@
   "effect": "ofx.net.sf.openfx.STMap",
   "pass": "start",
   "not_in_natron": [
-   "uvOffset_X",
-   "uvOffset_Y",
-   "uvScale_X",
-   "uvScale_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [
@@ -3500,14 +3447,21 @@
   "not_in_natron": [
    "recenter",
    "NatronParamFormatChoice",
-   "transformScale_X",
-   "transformScale_Y",
    "transformResetCenter",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
-  "starts_differently": [],
+  "starts_differently": [
+   [
+    "frameRange_X",
+    0,
+    1.0
+   ],
+   [
+    "frameRange_Y",
+    479,
+    1.0
+   ]
+  ],
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
@@ -3574,10 +3528,7 @@
  "ofx.net.sf.openfx.SlitScan-start": {
   "effect": "ofx.net.sf.openfx.SlitScan",
   "pass": "start",
-  "not_in_natron": [
-   "frameRange_X",
-   "frameRange_Y"
-  ],
+  "not_in_natron": [],
   "starts_differently": [],
   "result": "same",
   "wrong": 0.0,
@@ -3625,8 +3576,6 @@
    "outputComponents",
    "recenter",
    "NatronParamFormatChoice",
-   "frameRange_X",
-   "frameRange_Y",
    "ofx_secret_state"
   ],
   "starts_differently": [],
@@ -3676,12 +3625,7 @@
  "ofx.net.sf.openfx.SpriteSheet-start": {
   "effect": "ofx.net.sf.openfx.SpriteSheet",
   "pass": "start",
-  "not_in_natron": [
-   "spriteSize_X",
-   "spriteSize_Y",
-   "spriteRange_X",
-   "spriteRange_Y"
-  ],
+  "not_in_natron": [],
   "starts_differently": [],
   "result": "same",
   "wrong": 0.0,
@@ -3880,8 +3824,6 @@
   "effect": "ofx.net.sf.openfx.TransformMaskedPlugin",
   "pass": "start",
   "not_in_natron": [
-   "scale_X",
-   "scale_Y",
    "resetCenter",
    "ofx_secret_state"
   ],
@@ -3903,8 +3845,6 @@
   "effect": "ofx.net.sf.openfx.TransformPlugin",
   "pass": "start",
   "not_in_natron": [
-   "scale_X",
-   "scale_Y",
    "resetCenter",
    "ofx_secret_state"
   ],
@@ -3941,7 +3881,7 @@
   "result": "same",
   "wrong": 0.0,
   "most": 0.0,
-  "unchanged": true
+  "unchanged": false
  },
  "ofx.net.sf.openfx.VectorBlur-second": {
   "effect": "ofx.net.sf.openfx.VectorBlur",
@@ -3954,14 +3894,7 @@
  "ofx.net.sf.openfx.VectorBlur-start": {
   "effect": "ofx.net.sf.openfx.VectorBlur",
   "pass": "start",
-  "not_in_natron": [
-   "uvOffset_X",
-   "uvOffset_Y",
-   "motionAmount_X",
-   "motionAmount_Y",
-   "growBbox_X",
-   "growBbox_Y"
-  ],
+  "not_in_natron": [],
   "starts_differently": [],
   "result": "same",
   "wrong": 0.0,

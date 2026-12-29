@@ -176,9 +176,9 @@ def changes(manifest):
             low, high = p.get("sliderMin", p["min"]), p.get("sliderMax", p["max"])
             step = 0.15 * min(high - low, 1000)
             value = p["default"] + (step if p["default"] + step <= high else -step)
-            part = re.fullmatch(r"(.+)_([xyz])", name)
+            part = re.fullmatch(r"(.+)_([xyzXYZ])", name)
             value = round(value) if p["integer"] else value
-            out.append((part[1], "xyz".index(part[2]), "set", value) if part else (name, 0, "set", value))
+            out.append((part[1], "xyz".index(part[2].lower()), "set", value) if part else (name, 0, "set", value))
         elif kind == "angle":
             out.append((name, 0, "add", 20.0))
         elif kind == "color":
@@ -208,11 +208,11 @@ def translate(manifest, natron, second):
         if kind == "curve":
             texts.append(json.dumps(p["default"]))
             continue
-        part = re.fullmatch(r"(.+)_([xyz])", name)
+        part = re.fullmatch(r"(.+)_([xyzXYZ])", name)
         if name in values:
             began, now = start[name], values[name]
         elif part and isinstance(values.get(part[1]), list):
-            i = "xyz".index(part[2])
+            i = "xyz".index(part[2].lower())
             began, now = start[part[1]][i], values[part[1]][i]
         else:
             began = now = None
